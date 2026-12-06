@@ -51,7 +51,7 @@ If you use this code or these results, please cite:
 
 ```bibtex
 @article{driss2026beyond,
-  title   = {Beyond Black-Box Alerts: Hierarchical Retrieval-Augmented Reasoning for Interpretable {IoT} Intrusion Detection},
+  title   = {Beyond Black-Box Alerts: Hierarchical Retrieval-Grounded Explanations for IoT Intrusion Detection},
   author  = {Driss, Maha and Ben Atitallah, Safa and Saidam, Wahaj and Boulila, Wadii},
   journal = {Journal of Information Security and Applications},
   year    = {2026}
