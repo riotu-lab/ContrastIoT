@@ -1,0 +1,10 @@
+{
+ "binary": {
+  "nlist": 1024,
+  "nprobe": 8
+ },
+ "attack": {
+  "nlist": 512,
+  "nprobe": 8
+ }
+}

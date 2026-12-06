@@ -1,0 +1,12 @@
+Class,Training flows,Proportion (%)
+DOS_SYN_Hping,"68,154",76.89
+BENIGN,"9,004",10.16
+ARP_Poisoning,"5,580",6.29
+NMAP_UDP_SCAN,"1,865",2.10
+NMAP_XMAS_TREE_SCAN,"1,447",1.63
+NMAP_OS_DETECTION,"1,440",1.62
+NMAP_TCP_scan,722,0.81
+DDOS_Slowloris,384,0.43
+Metasploit_Brute_Force_SSH,27,0.03
+NMAP_FIN_SCAN,20,0.02
+Total,"88,643",100.00

@@ -1,0 +1,48 @@
+# RT-IoT22 (10 classes after merging the three benign sources)
+name: rtiot2022
+
+data:
+  path: rtiot2022/RT_IOT2022.csv
+  label_col: Attack_type
+  binary_col: binary_label
+  binary_from_label: true
+  benign_label: BENIGN
+  merge_to_benign: [Thing_Speak, MQTT_Publish, Wipro_bulb]
+  strip_labels: true
+  drop_columns: ["no", "Unnamed: 0"]             # row-counter columns
+  clean: dropna
+  remove_constant: true
+  transform: signed_log
+  no_log_columns: ["id.orig_p", "id.resp_p"]     # port numbers: standardised only
+  split: {test_size: 0.2, random_state: 42}
+
+encoder:                           # Stage 1; identical on all datasets
+  hidden_dims: [256]
+  emb_dim: 128
+  proj_dim: 128
+  noise_std: 0.05                  # view 1: Gaussian noise sigma_n
+  drop_prob: 0.10                  # view 2: feature masking p_drop
+  temperature: 0.2                 # NT-Xent tau
+  epochs: 20
+  batch_size: 512
+  lr: 0.001
+  encode_batch_size: 8192
+
+retrieval:
+  k_list: [3, 5, 7, 9]
+  conf_threshold: 0.75
+  binary_index: flat
+  attack_index: flat
+
+llm:
+  model: mistral
+  url: http://localhost:11434/api/chat
+  prompt: rtiot2022
+  options: {temperature: 0.1, num_ctx: 8192, seed: 42}
+  timeout: 120
+  round_features: 4
+
+evaluation:
+  sampler: capped_per_class
+  min_per_class: 2
+  max_per_class: 200

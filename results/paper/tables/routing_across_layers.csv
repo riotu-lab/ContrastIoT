@@ -1,0 +1,7 @@
+Decision layer,Test subsets: CICIDS2017,Test subsets: RT-IoT22,Test subsets: WUSTL-EHMS-2020,Randomly sampled test flows: CICIDS2017,Randomly sampled test flows: RT-IoT22,Randomly sampled test flows: WUSTL-EHMS-2020
+L1: Binary FAISS (benign filter),9.25,11.70,87.00,76.30,10.15,87.25
+L2: LLM reasoning (RAG),84.55,85.65,8.85,21.75,88.75,8.05
+L3: Distance-weighted k-NN (terminal),6.20,2.65,4.15,1.95,1.10,4.70
+  of which high-confidence (≥ γ_knn),6.05,2.60,4.10,–,–,–
+  of which low-confidence (< γ_knn),0.15,0.05,0.05,–,–,–
+Flows that call the LLM (L2 + L3),90.75,88.30,13.00,23.70,89.85,12.75

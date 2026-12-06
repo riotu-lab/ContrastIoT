@@ -1,0 +1,11 @@
+,CICIDS2017,RT-IoT22,WUSTL-EHMS-2020
+Classes,16,10,3
+Training flows,"1,511,978","88,643","11,748"
+Validation flows,"167,998","9,850","1,306"
+Test flows,"419,995","24,624","3,264"
+Input features d,82,80,29
+log-scaled / linear,82 / 0,78 / 2,21 / 8
+Constant features removed,0,1,6
+Duplicate training flows (%),17.3,3.1,0.0
+Label-conflicting vectors,104,5,0
+Test flows with a training copy (%),20.2,6.2,0.0

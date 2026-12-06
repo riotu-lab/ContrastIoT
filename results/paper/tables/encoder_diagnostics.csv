@@ -1,0 +1,4 @@
+Dataset,Initial NT-Xent loss,Final NT-Xent loss,Effective rank,Distinct embeddings (%)
+CICIDS2017,2.811 ± 0.004,2.471 ± 0.002,47.8 ± 1.1,82.67
+RT-IoT22,4.175 ± 0.015,3.409 ± 0.008,22.0 ± 0.4,96.94
+WUSTL-EHMS-2020,4.261 ± 0.045,3.052 ± 0.012,41.5 ± 0.7,100.00

@@ -1,0 +1,167 @@
+{
+ "exact_copies": {
+  "cicids2017": {
+   "copied_flows_by_class": {
+    "Portscan": 183,
+    "Infiltration - Portscan": 174,
+    "BENIGN": 13
+   },
+   "copied_flow_errors": 23,
+   "copied_flow_errors_by_pair": [
+    {
+     "true_label": "Infiltration - Portscan",
+     "pred": "Portscan",
+     "n": 18
+    },
+    {
+     "true_label": "Portscan",
+     "pred": "Infiltration - Portscan",
+     "n": 5
+    }
+   ],
+   "novel_with_stored_neighbour_within_1e-4_pct": 63.07
+  },
+  "rtiot2022": {
+   "copied_flows_by_class": {
+    "DOS_SYN_Hping": 45,
+    "BENIGN": 12,
+    "ARP_poisioning": 7,
+    "NMAP_UDP_SCAN": 1,
+    "Metasploit_Brute_Force_SSH": 1
+   },
+   "copied_flow_errors": 2,
+   "copied_flow_errors_by_pair": [
+    {
+     "true_label": "BENIGN",
+     "pred": "ARP_poisioning",
+     "n": 1
+    },
+    {
+     "true_label": "Metasploit_Brute_Force_SSH",
+     "pred": "NMAP_UDP_SCAN",
+     "n": 1
+    }
+   ],
+   "novel_with_stored_neighbour_within_1e-4_pct": 70.48
+  },
+  "wustl_ehms2020": {
+   "copied_flows_by_class": {},
+   "copied_flow_errors": 0,
+   "copied_flow_errors_by_pair": [],
+   "novel_with_stored_neighbour_within_1e-4_pct": 8.65
+  }
+ },
+ "faiss_cascade_retrieval_ms": {
+  "A (flat binary + flat attack)": 56.22,
+  "B (ivf binary + ivf attack)": 5.48,
+  "C (ivf binary + flat attack)": 7.26,
+  "D (flat binary + ivf attack)": 54.52
+ },
+ "ragas": {
+  "cicids2017": {
+   "n_explanations": 1815,
+   "faithfulness_accepted_mean": 0.468,
+   "faithfulness_rejected_mean": 0.36,
+   "mann_whitney_U": 137867.0,
+   "mann_whitney_p_two_sided": 3.4394706362732067e-09,
+   "auroc_faithfulness_for_llm_label_correct": 0.65
+  },
+  "rtiot2022": {
+   "n_explanations": 1766,
+   "faithfulness_accepted_mean": 0.412,
+   "faithfulness_rejected_mean": 0.271,
+   "mann_whitney_U": 63711.0,
+   "mann_whitney_p_two_sided": 4.406055614107466e-07,
+   "auroc_faithfulness_for_llm_label_correct": 0.64
+  },
+  "wustl_ehms2020": {
+   "n_explanations": 260,
+   "faithfulness_accepted_mean": 0.255,
+   "faithfulness_rejected_mean": 0.211,
+   "mann_whitney_U": 8396.0,
+   "mann_whitney_p_two_sided": 0.059591082449720244,
+   "auroc_faithfulness_for_llm_label_correct": 0.54
+  }
+ },
+ "neighbour_agreement_gate": {
+  "cicids2017": {
+   "escalated_flows": 1815,
+   "accepted_pct_of_escalated": 93.2,
+   "incorrect_llm_labels_on_escalated_attacks": 91,
+   "rejected_by_gate": 89,
+   "rejected_pct": 97.8,
+   "accepted_llm_label_equals_weighted_knn": true,
+   "rejected_flows": 124,
+   "rejected_with_label_carried_by_no_neighbour": 1,
+   "knn_correct_on_rejected_pct": 82.3,
+   "rejected_llm_label_correct_pct": 28.2
+  },
+  "rtiot2022": {
+   "escalated_flows": 1766,
+   "accepted_pct_of_escalated": 97.0,
+   "incorrect_llm_labels_on_escalated_attacks": 45,
+   "rejected_by_gate": 42,
+   "rejected_pct": 93.3,
+   "accepted_llm_label_equals_weighted_knn": true,
+   "rejected_flows": 53,
+   "rejected_with_label_carried_by_no_neighbour": 33,
+   "knn_correct_on_rejected_pct": 83.0,
+   "rejected_llm_label_correct_pct": 15.1
+  },
+  "wustl_ehms2020": {
+   "escalated_flows": 260,
+   "accepted_pct_of_escalated": 68.1,
+   "incorrect_llm_labels_on_escalated_attacks": 67,
+   "rejected_by_gate": 67,
+   "rejected_pct": 100.0,
+   "accepted_llm_label_equals_weighted_knn": true,
+   "rejected_flows": 83,
+   "rejected_with_label_carried_by_no_neighbour": 81,
+   "knn_correct_on_rejected_pct": 80.7,
+   "rejected_llm_label_correct_pct": 1.2
+  }
+ },
+ "escalated_explanations_mentioning_the_neighbours_pct": {
+  "cicids2017": 23.4,
+  "rtiot2022": 37.0,
+  "wustl_ehms2020": 59.2
+ },
+ "layer1_confidence_validation_5_seeds": {
+  "cicids2017": {
+   "correct": {
+    "n": 50477,
+    "pct_eq_1": 99.9,
+    "pct_below_0.85": 0.0
+   },
+   "incorrect": {
+    "n": 18,
+    "pct_eq_1": 44.4,
+    "pct_below_0.85": 55.6
+   }
+  },
+  "rtiot2022": {
+   "correct": {
+    "n": 49139,
+    "pct_eq_1": 99.7,
+    "pct_below_0.85": 0.3
+   },
+   "incorrect": {
+    "n": 111,
+    "pct_eq_1": 29.7,
+    "pct_below_0.85": 66.7
+   }
+  },
+  "wustl_ehms2020": {
+   "correct": {
+    "n": 6125,
+    "pct_eq_1": 88.9,
+    "pct_below_0.85": 11.1
+   },
+   "incorrect": {
+    "n": 405,
+    "pct_eq_1": 40.0,
+    "pct_below_0.85": 60.0
+   }
+  }
+ }
+}

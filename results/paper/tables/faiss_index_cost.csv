@@ -1,0 +1,11 @@
+Memory,Index,Mean latency (ms),Recall@9 (%),Index size (MB),Decision changes
+Binary (1.51 M),"Flat, all flows stored",60.73,– (exact),738,–
+Binary (1.51 M),"Flat, distinct vectors",53.56,100.00,610,reference
+Binary (1.51 M),"IVF, nlist = 1024, nprobe = 8",0.81,99.99,620,none
+Binary (1.51 M),"IVF, nlist = 1024, nprobe = 16",1.22,100.00,620,none
+Binary (1.51 M),"HNSW, M = 32, ef = 64",0.25,99.37,935,none
+Attack (0.36 M),"Flat, distinct vectors",8.11,100.00,100,reference
+Attack (0.36 M),"IVF, nlist = 128, nprobe = 64",4.83,99.99,101,none
+Attack (0.36 M),"IVF, nlist = 128, nprobe = 8",0.57,96.40,101,none
+Attack (0.36 M),"IVF, nlist = 512, nprobe = 8",0.29,81.01,102,none
+Attack (0.36 M),"HNSW, M = 32, ef = 64",0.23,61.13,153,0.04% of L3 labels

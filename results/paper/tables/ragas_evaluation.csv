@@ -1,0 +1,12 @@
+Dataset,Stratum,n,LLM label accuracy,faithfulness,answer_relevancy,context_precision,context_recall
+CICIDS2017,All,1815,0.950,0.460 ± 0.188,0.732 ± 0.067,0.709 ± 0.248,1.000
+CICIDS2017,LLM label accepted (L2),1691,0.999,0.468 ± 0.187,0.731 ± 0.064,0.717 ± 0.249,1.000
+CICIDS2017,LLM label rejected (L3),124,0.282,0.360 ± 0.178,0.743 ± 0.091,0.589 ± 0.192,1.000
+RT-IoT22,All,1766,0.969,0.407 ± 0.180,0.731 ± 0.052,0.764 ± 0.252,0.992 ± 0.092
+RT-IoT22,LLM label accepted (L2),1713,0.994,0.412 ± 0.179,0.731 ± 0.052,0.771 ± 0.250,0.994 ± 0.076
+RT-IoT22,LLM label rejected (L3),53,0.151,0.271 ± 0.156,0.709 ± 0.041,0.538 ± 0.192,0.906 ± 0.295
+RT-IoT22,True benign (escalated),10,0.000,0.338 ± 0.175,0.685 ± 0.059,1.000,0.000
+WUSTL-EHMS-2020,All,260,0.458,0.241 ± 0.157,0.715 ± 0.055,0.640 ± 0.229,0.712 ± 0.454
+WUSTL-EHMS-2020,LLM label accepted (L2),177,0.667,0.255 ± 0.154,0.724 ± 0.052,0.667 ± 0.236,0.667 ± 0.473
+WUSTL-EHMS-2020,LLM label rejected (L3),83,0.012,0.211 ± 0.159,0.695 ± 0.057,0.584 ± 0.204,0.807 ± 0.397
+WUSTL-EHMS-2020,True benign (escalated),74,0.000,0.235 ± 0.127,0.724 ± 0.058,1.000,0.000

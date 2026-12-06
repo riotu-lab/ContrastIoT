@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Overall detection performance of ContrastIoT on the 2,000-flow test subsets (seed 42), in \%; brackets: 95 \% bootstrap confidence intervals.}
+\label{tab:overall}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+Dataset & Accuracy & Precision & Recall & Weighted F1 & Macro-F1 & FPR & FNR & Min. Recall & Flagged \\
+\midrule
+CICIDS2017 & 98.70 [98.20, 99.15] & 98.74 & 98.70 & 98.69 & 97.20 [91.68, 99.24] & 0.00 & 0.11 & 95.02 & 0.15 \\
+RT-IoT22 & 99.05 [98.60, 99.45] & 99.09 & 99.05 & 99.05 & 96.59 [92.07, 99.27] & 4.10 & 0.00 & 88.46 & 0.05 \\
+WUSTL-EHMS-2020 (selected: $\gamma$\_bin = 0.70) & 92.20 [91.00, 93.35] & 91.73 & 92.20 & 91.91 & 78.56 [75.80, 81.30] & 4.27 & 30.34 & -- & 0.05 \\
+WUSTL-EHMS-2020 (default: $\gamma$\_bin = 0.85) & 85.45 [83.90, 87.00] & 91.28 & 85.45 & 87.60 & 74.68 [72.28, 76.95] & 13.85 & 18.73 & -- & 0.10 \\
+\bottomrule
+\end{tabular}}
+\end{table}

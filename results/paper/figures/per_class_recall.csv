@@ -1,0 +1,30 @@
+dataset,class,n,recall
+cicids2017,Web Attack - SQL Injection,3,0.6666666666666666
+cicids2017,Infiltration,7,0.8571428571428571
+cicids2017,Infiltration - Portscan,183,0.9016393442622951
+cicids2017,Web Attack - Brute Force,14,0.9285714285714286
+cicids2017,Portscan,184,0.9728260869565217
+cicids2017,Heartbleed,2,1.0
+cicids2017,Web Attack - XSS,4,1.0
+cicids2017,Botnet,134,1.0
+cicids2017,DDoS,179,1.0
+cicids2017,BENIGN,183,1.0
+cicids2017,DoS Slowhttptest,183,1.0
+cicids2017,DoS Slowloris,183,1.0
+cicids2017,FTP-Patator,183,1.0
+cicids2017,SSH-Patator,184,1.0
+cicids2017,DoS GoldenEye,185,1.0
+cicids2017,DoS Hulk,189,1.0
+rtiot2022,Metasploit_Brute_Force_SSH,7,0.7142857142857143
+rtiot2022,NMAP_FIN_SCAN,6,0.8333333333333334
+rtiot2022,BENIGN,244,0.9590163934426229
+rtiot2022,NMAP_UDP_SCAN,207,0.9806763285024155
+rtiot2022,DDOS_Slowloris,107,0.9906542056074766
+rtiot2022,ARP_poisioning,228,0.9956140350877193
+rtiot2022,NMAP_TCP_scan,200,1.0
+rtiot2022,NMAP_XMAS_TREE_SCAN,203,1.0
+rtiot2022,NMAP_OS_DETECTION,206,1.0
+rtiot2022,DOS_SYN_Hping,592,1.0
+wustl_ehms2020,Spoofing,143,0.42657342657342656
+wustl_ehms2020,normal,1733,0.9572994806693594
+wustl_ehms2020,Data Alteration,124,1.0

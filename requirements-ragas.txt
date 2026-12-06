@@ -1,0 +1,6 @@
+# Separate environment for experiments/s8_ragas.py only (RAGAS pins its own LangChain versions).
+# Versions used for the paper: results/run_info/ragas_env_freeze.txt (RAGAS 0.2.15).
+ragas>=0.2.6,<0.3
+langchain-ollama>=0.2
+langchain-community<0.4
+PyYAML>=6.0

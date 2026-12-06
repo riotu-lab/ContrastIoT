@@ -1,0 +1,47 @@
+# WUSTL-EHMS-2020 (normal, Spoofing, Data Alteration)
+name: wustl_ehms2020
+
+data:
+  path: wustl_ehms2020/wustl-ehms-2020_with_attacks_categories.csv
+  label_col: Attack Category
+  binary_col: Label                # provided by the dataset (0 = normal, 1 = attack)
+  binary_from_label: false
+  benign_label: normal
+  merge_to_benign: []
+  strip_labels: false
+  drop_columns: [Packet_num]       # addresses, MACs, Dir and Flgs are non-numeric and dropped automatically
+  clean: none
+  remove_constant: true
+  transform: signed_log
+  no_log_columns: [Temp, SpO2, Pulse_Rate, SYS, DIA, Heart_rate, Resp_Rate, ST]   # bounded biometrics
+  split: {test_size: 0.2, random_state: 42}
+
+encoder:                           # Stage 1; identical on all datasets
+  hidden_dims: [256]
+  emb_dim: 128
+  proj_dim: 128
+  noise_std: 0.05                  # view 1: Gaussian noise sigma_n
+  drop_prob: 0.10                  # view 2: feature masking p_drop
+  temperature: 0.2                 # NT-Xent tau
+  epochs: 20
+  batch_size: 512
+  lr: 0.001
+  encode_batch_size: 8192
+
+retrieval:
+  k_list: [3, 5, 7, 9]
+  conf_threshold: 0.75
+  binary_index: flat
+  attack_index: flat
+
+llm:
+  model: mistral
+  url: http://localhost:11434/api/chat
+  prompt: wustl_ehms2020
+  options: {temperature: 0, num_ctx: 8192, seed: 42}
+  timeout: 120
+  round_features: null             # feature values are sent unrounded
+  max_neighbor_hints: 3
+
+evaluation:
+  sampler: one_per_class_then_random

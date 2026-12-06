@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below."
+title: "ContrastIoT"
+license: MIT
+authors:
+  - family-names: Driss
+    given-names: Maha
+  - family-names: Ben Atitallah
+    given-names: Safa
+  - family-names: Saidam
+    given-names: Wahaj
+  - family-names: Boulila
+    given-names: Wadii
+preferred-citation:
+  type: article
+  title: "Beyond Black-Box Alerts: Hierarchical Retrieval-Augmented Reasoning for Interpretable IoT Intrusion Detection"
+  authors:
+    - family-names: Driss
+      given-names: Maha
+    - family-names: Ben Atitallah
+      given-names: Safa
+    - family-names: Saidam
+      given-names: Wahaj
+    - family-names: Boulila
+      given-names: Wadii
+  journal: "Journal of Information Security and Applications"
+  year: 2026

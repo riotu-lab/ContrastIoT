@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Comparison of ContrastIoT with supervised baselines (\%). Baselines and the LLM-free cascade: mean $\pm$ std over five seeds (LLM-free cascade with default thresholds); full ContrastIoT: seed 42, validation-selected thresholds.}
+\label{tab:baselines}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Evaluation & Method & Evidence & CICIDS2017 Acc. & CICIDS2017 Macro-F1 & RT-IoT22 Acc. & RT-IoT22 Macro-F1 & WUSTL-EHMS-2020 Acc. & WUSTL-EHMS-2020 Macro-F1 \\
+\midrule
+2,000-flow test subsets & Random Forest & -- & 98.60 $\pm$ 0.04 & 94.86 $\pm$ 0.92 & 99.35 $\pm$ 0.08 & 96.37 $\pm$ 0.69 & 92.88 $\pm$ 0.13 & 69.49 $\pm$ 0.53 \\
+2,000-flow test subsets & XGBoost & -- & 98.60 $\pm$ 0.00 & 95.06 $\pm$ 0.00 & 99.45 $\pm$ 0.00 & 96.97 $\pm$ 0.00 & 95.15 $\pm$ 0.00 & 83.42 $\pm$ 0.00 \\
+2,000-flow test subsets & MLP & -- & 98.46 $\pm$ 0.19 & 94.76 $\pm$ 2.79 & 98.37 $\pm$ 0.04 & 95.01 $\pm$ 0.59 & 93.78 $\pm$ 0.04 & 74.64 $\pm$ 0.88 \\
+2,000-flow test subsets & ContrastIoT without LLM & Neighbors & 98.70 $\pm$ 0.00 & 97.20 $\pm$ 0.00 & 99.17 $\pm$ 0.08 & 96.71 $\pm$ 0.09 & 85.77 $\pm$ 0.27 & 74.80 $\pm$ 0.28 \\
+2,000-flow test subsets & ContrastIoT (full) & Neighbors + LLM text & 98.70 & 97.20 & 99.05 & 96.59 & 92.20 & 78.56 \\
+Full test splits & Random Forest & -- & 99.49 $\pm$ 0.00 & 95.04 $\pm$ 0.93 & 99.81 $\pm$ 0.01 & 95.70 $\pm$ 0.57 & 93.09 $\pm$ 0.05 & 69.47 $\pm$ 0.44 \\
+Full test splits & XGBoost & -- & 99.49 $\pm$ 0.00 & 95.20 $\pm$ 0.00 & 99.83 $\pm$ 0.00 & 97.03 $\pm$ 0.00 & 95.25 $\pm$ 0.00 & 82.70 $\pm$ 0.00 \\
+Full test splits & MLP & -- & 99.42 $\pm$ 0.04 & 93.61 $\pm$ 2.83 & 99.64 $\pm$ 0.03 & 95.32 $\pm$ 0.75 & 93.89 $\pm$ 0.03 & 73.88 $\pm$ 0.78 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,14 @@
+Metric,CICIDS2017,RT-IoT22,WUSTL-EHMS-2020
+"Component latency (mean, ms): Encoding",1.02,1.47,1.00
+"Component latency (mean, ms): Binary memory retrieval",1.81,5.86,1.07
+"Component latency (mean, ms): Attack memory retrieval",12.04,5.16,0.40
+"Component latency (mean, ms): LLM inference","2,005","2,184","1,978"
+"Component latency (mean, ms): Weighted k-NN fallback",0.14,0.15,0.14
+"End-to-end (median / P95, ms): Layer 1 exit (benign)",2.88 / 4.01,7.41 / 8.19,1.96 / 3.08
+"End-to-end (median / P95, ms): LLM path (escalated flows)","1,995 / 2,446","2,066 / 2,773","1,964 / 2,233"
+Mean end-to-end latency (ms),481.0,"1,974.0",254.3
+LLM invocation rate (%),23.70,89.85,12.75
+Sequential throughput (flows/s),2.08,0.51,3.93
+"Supervised baselines (median prediction latency, ms): Random Forest",24.23,24.24,24.84
+"Supervised baselines (median prediction latency, ms): XGBoost",0.69,0.57,0.50
+"Supervised baselines (median prediction latency, ms): MLP",0.33,0.35,0.35

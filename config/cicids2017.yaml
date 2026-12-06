@@ -1,0 +1,50 @@
+# CICIDS2017 
+name: cicids2017
+
+data:
+  path: cicids2017/cleaned_improved_cicids2017.csv   # relative to CONTRASTIOT_DATA_DIR
+  label_col: Label
+  binary_col: binary_label
+  binary_from_label: true
+  benign_label: BENIGN
+  merge_to_benign: []
+  strip_labels: false
+  drop_columns: []                 # the file has no flow-ID, address, port or timestamp column
+  clean: none
+  remove_constant: true
+  transform: signed_log            # sign(x) * log(1 + |x|) before standardisation
+  no_log_columns: []
+  split: {test_size: 0.2, random_state: 42}
+
+encoder:                           # Stage 1; identical on all datasets
+  hidden_dims: [256]
+  emb_dim: 128
+  proj_dim: 128
+  noise_std: 0.05                  # view 1: Gaussian noise sigma_n
+  drop_prob: 0.10                  # view 2: feature masking p_drop
+  temperature: 0.2                 # NT-Xent tau
+  epochs: 20
+  batch_size: 512
+  lr: 0.001
+  encode_batch_size: 8192
+
+retrieval:                         # Stage 2
+  k_list: [3, 5, 7, 9]
+  conf_threshold: 0.75             # c_stop of the adaptive vote
+  binary_index: ivf                # 1.51 M flows: inverted-file index
+  attack_index: flat
+  nlist: 1024
+  nprobe: 16
+
+llm:                               # Layer 2
+  model: mistral                   # Mistral 7B, Q4_K_M, served by Ollama
+  url: http://localhost:11434/api/chat
+  prompt: cicids2017
+  options: {temperature: 0.1, num_ctx: 8192, seed: 42}
+  timeout: 120
+  round_features: 4
+
+evaluation:                        # sampler of the LLM subsets
+  sampler: capped_per_class
+  min_per_class: 2
+  max_per_class: 200

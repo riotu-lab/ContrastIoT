@@ -1,0 +1,21 @@
+{
+ "dataset": "rtiot2022",
+ "minority_classes": [
+  "DDOS_Slowloris",
+  "Metasploit_Brute_Force_SSH",
+  "NMAP_FIN_SCAN",
+  "NMAP_TCP_scan"
+ ],
+ "default": {
+  "binary": 0.85,
+  "llm": 0.75,
+  "knn": 0.6
+ },
+ "selected": {
+  "binary": 0.85,
+  "llm": 0.75,
+  "knn": 0.6
+ },
+ "n_val": 1000,
+ "n_test": 2000
+}

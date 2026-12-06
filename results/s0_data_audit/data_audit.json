@@ -1,0 +1,186 @@
+[
+ {
+  "dataset": "wustl_ehms2020",
+  "train_flows": 11748,
+  "val_flows": 1306,
+  "test_flows": 3264,
+  "columns_in_file": 45,
+  "non_numeric_removed": [
+   "Dir",
+   "Flgs",
+   "SrcAddr",
+   "DstAddr",
+   "Sport",
+   "SrcMac",
+   "DstMac"
+  ],
+  "identifiers_removed": [
+   "Packet_num"
+  ],
+  "constant_removed": [
+   "Dport",
+   "SrcGap",
+   "DstGap",
+   "DIntPktAct",
+   "dMinPktSz",
+   "Trans"
+  ],
+  "d_inputs": 29,
+  "n_log": 21,
+  "linear_no_log": [
+   "Temp",
+   "SpO2",
+   "Pulse_Rate",
+   "SYS",
+   "DIA",
+   "Heart_rate",
+   "Resp_Rate",
+   "ST"
+  ],
+  "nan_or_inf_train": 0,
+  "iqr_zero_features": 13,
+  "max_abs_value": 3938000.0,
+  "duplicate_train_flows_pct": 0.0,
+  "conflicting_label_vectors": 0,
+  "flows_in_conflicting_vectors": 0,
+  "val_with_training_copy_pct": 0.0,
+  "test_with_training_copy_pct": 0.0,
+  "val_with_training_copy_pct_by_class": {
+   "Data Alteration": 0.0,
+   "Spoofing": 0.0,
+   "normal": 0.0
+  },
+  "classes_train": {
+   "normal": 10275,
+   "Spoofing": 809,
+   "Data Alteration": 664
+  },
+  "non_finite_model_inputs": {
+   "train": 0,
+   "val": 0,
+   "test": 0
+  }
+ },
+ {
+  "dataset": "rtiot2022",
+  "train_flows": 88643,
+  "val_flows": 9850,
+  "test_flows": 24624,
+  "columns_in_file": 86,
+  "non_numeric_removed": [
+   "proto",
+   "service"
+  ],
+  "identifiers_removed": [
+   "no"
+  ],
+  "constant_removed": [
+   "bwd_URG_flag_count"
+  ],
+  "d_inputs": 80,
+  "n_log": 78,
+  "linear_no_log": [
+   "id.orig_p",
+   "id.resp_p"
+  ],
+  "nan_or_inf_train": 0,
+  "iqr_zero_features": 65,
+  "max_abs_value": 21728335577.964783,
+  "duplicate_train_flows_pct": 3.063975722843315,
+  "conflicting_label_vectors": 5,
+  "flows_in_conflicting_vectors": 92,
+  "val_with_training_copy_pct": 6.253807106598986,
+  "test_with_training_copy_pct": 6.164717348927875,
+  "val_with_training_copy_pct_by_class": {
+   "ARP_poisioning": 1.94,
+   "BENIGN": 4.5,
+   "DDOS_Slowloris": 0.0,
+   "DOS_SYN_Hping": 7.38,
+   "Metasploit_Brute_Force_SSH": 0.0,
+   "NMAP_FIN_SCAN": 0.0,
+   "NMAP_OS_DETECTION": 0.0,
+   "NMAP_TCP_scan": 0.0,
+   "NMAP_UDP_SCAN": 0.0,
+   "NMAP_XMAS_TREE_SCAN": 0.0
+  },
+  "classes_train": {
+   "DOS_SYN_Hping": 68154,
+   "BENIGN": 9004,
+   "ARP_poisioning": 5580,
+   "NMAP_UDP_SCAN": 1865,
+   "NMAP_XMAS_TREE_SCAN": 1447,
+   "NMAP_OS_DETECTION": 1440,
+   "NMAP_TCP_scan": 722,
+   "DDOS_Slowloris": 384,
+   "Metasploit_Brute_Force_SSH": 27,
+   "NMAP_FIN_SCAN": 20
+  },
+  "non_finite_model_inputs": {
+   "train": 0,
+   "val": 0,
+   "test": 0
+  }
+ },
+ {
+  "dataset": "cicids2017",
+  "train_flows": 1511978,
+  "val_flows": 167998,
+  "test_flows": 419995,
+  "columns_in_file": 84,
+  "non_numeric_removed": [],
+  "identifiers_removed": [],
+  "constant_removed": [],
+  "d_inputs": 82,
+  "n_log": 82,
+  "linear_no_log": [],
+  "nan_or_inf_train": 0,
+  "iqr_zero_features": 25,
+  "max_abs_value": 30004073710.0,
+  "duplicate_train_flows_pct": 17.349855619592347,
+  "conflicting_label_vectors": 104,
+  "flows_in_conflicting_vectors": 64244,
+  "val_with_training_copy_pct": 20.219288324861008,
+  "test_with_training_copy_pct": 20.24595530899177,
+  "val_with_training_copy_pct_by_class": {
+   "BENIGN": 12.5,
+   "Botnet": 0.0,
+   "DDoS": 0.0,
+   "DoS GoldenEye": 0.0,
+   "DoS Hulk": 0.0,
+   "DoS Slowhttptest": 0.0,
+   "DoS Slowloris": 0.0,
+   "FTP-Patator": 0.0,
+   "Heartbleed": 0.0,
+   "Infiltration": 0.0,
+   "Infiltration - Portscan": 94.2,
+   "Portscan": 99.15,
+   "SSH-Patator": 0.0,
+   "Web Attack - Brute Force": 0.0,
+   "Web Attack - SQL Injection": 0.0,
+   "Web Attack - XSS": 0.0
+  },
+  "classes_train": {
+   "BENIGN": 1148068,
+   "Portscan": 114528,
+   "DoS Hulk": 114096,
+   "DDoS": 68503,
+   "Infiltration - Portscan": 51673,
+   "DoS GoldenEye": 5449,
+   "FTP-Patator": 2860,
+   "DoS Slowloris": 2778,
+   "SSH-Patator": 2132,
+   "DoS Slowhttptest": 1253,
+   "Botnet": 530,
+   "Web Attack - Brute Force": 52,
+   "Infiltration": 26,
+   "Web Attack - XSS": 13,
+   "Web Attack - SQL Injection": 9,
+   "Heartbleed": 8
+  },
+  "non_finite_model_inputs": {
+   "train": 0,
+   "val": 0,
+   "test": 0
+  }
+ }
+]

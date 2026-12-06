@@ -1,0 +1,73 @@
+# Evaluation protocol shared by all experiments. Thresholds are selected on validation
+# data only; the test subsets are evaluated once.
+
+datasets: [wustl_ehms2020, rtiot2022, cicids2017]          # run order: smallest first
+
+split:
+  validation_fraction: 0.10       # stratified hold-out of the training split (never in encoder or memories)
+  validation_seed: 42
+
+seeds: [42, 13, 123, 777, 2026]   # encoder initialisation, shuffling, augmentation
+llm_seed: 42                      # LLM experiments use the seed-42 encoder and memories
+
+evaluation:
+  # LLM-free analyses (five seeds): stratified sample of up to n_eval flows per split, topped up so
+  # that every class has >= min_per_class flows (or all of its flows)
+  n_eval: 10000
+  min_per_class: 30
+  # LLM subsets (seed 42), drawn with each dataset's sampler (config/<dataset>.yaml: evaluation)
+  n_val_llm: 1000                 # threshold selection
+  n_test_llm: 2000                # reported results
+  bootstrap: 1000                 # flow-level bootstrap resamples (95 % confidence intervals)
+  minority_share_pct: 1.0         # minority class: < 1 % of the training split
+
+thresholds:
+  default: {binary: 0.85, llm: 0.75, knn: 0.60}
+  grid:
+    binary: [0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.00]
+    llm:    [0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95]
+    knn:    [0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90]
+  # One threshold varies at a time. Selection: highest validation macro-F1; values within tie_tol of
+  # the best are tied, ties go to the default value, then to the lower attack leakage, then to the
+  # lower value.
+  selection_metric: macro_f1
+  tie_tol: 0.005
+
+llm_budget:                       # every step that calls the LLM
+  retries: 3                      # failed or empty answers are retried (never cached) ...
+  backoff_s: 5                    # ... after 5, 10, 20 s
+  max_failure_rate: 0.01          # a step aborts if more than 1 % of its live calls still fail
+
+latency:                          # live end-to-end runs
+  # random flows of the FULL test split (natural class distribution)
+  n_flows: 2000                   # timed flows (after warm-up) ...
+  min_llm_flows: 30               # ... continued until at least this many timed flows reached the LLM
+  max_flows: 2000                 # hard stop
+  warmup: 20
+  faiss_threads: 1                # single-flow inference
+
+baselines:                        # same preprocessed inputs, same splits
+  random_forest: {n_estimators: 100, n_jobs: 8}
+  xgboost: {n_estimators: 200, max_depth: 8, learning_rate: 0.1, tree_method: hist, n_jobs: 8}
+  xgboost_device: cpu
+  mlp: {hidden: [256, 128], epochs: 20, batch_size: 512, lr: 0.001}
+  latency_repeats: 5
+  worker_timeout_s: 3600          # a model run that exceeds this is killed and retried once
+
+faiss:                            # scalability study: CICIDS2017, seed-42 embeddings
+  dataset: cicids2017
+  n_queries: 2100
+  warmup: 100
+  timed: 2000
+  repeats: 3
+  grid:
+    binary: {nlist: [256, 512, 1024], nprobe: [8, 16, 32, 64]}
+    attack: {nlist: [128, 256, 512], nprobe: [8, 16, 32, 64]}
+  hnsw: {M: 32, efSearch: 64}
+  growth: {start: 100000, step: 200000}
+
+explanations:                     # RAGAS evaluation (no new LLM call)
+  max_flows_per_dataset: 2000     # every test flow that reaches Layer 2 (at most 2,000 per dataset)
+  judge_model: qwen2.5:14b        # judge from another model family than the generator
+  embedding_model: nomic-embed-text
+  judge_temperature: 0

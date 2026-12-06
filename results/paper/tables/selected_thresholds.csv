@@ -1,0 +1,4 @@
+Dataset,γ_bin,γ_llm,γ_knn,Validation macro-F1 (%),Test macro-F1 (%) selected,Test macro-F1 (%) default
+CICIDS2017,0.85,0.75,0.60,98.93,97.20,97.20
+RT-IoT22,0.85,0.75,0.60,89.43,96.59,96.59
+WUSTL-EHMS-2020,0.70,0.75,0.60,76.57,78.56,74.68

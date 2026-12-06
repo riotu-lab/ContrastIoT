@@ -1,0 +1,16 @@
+{
+ "dataset": "wustl_ehms2020",
+ "minority_classes": [],
+ "default": {
+  "binary": 0.85,
+  "llm": 0.75,
+  "knn": 0.6
+ },
+ "selected": {
+  "binary": 0.7,
+  "llm": 0.75,
+  "knn": 0.6
+ },
+ "n_val": 1000,
+ "n_test": 2000
+}

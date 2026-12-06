@@ -1,0 +1,23 @@
+\begin{table}[t]
+\centering
+\caption{RAGAS evaluation of the explanations of every test flow that reaches the LLM (mean $\pm$ standard deviation; judge Qwen2.5-14B). LLM label accuracy is the accuracy the LLM label would have had.}
+\label{tab:ragas}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Dataset & Stratum & n & LLM label accuracy & faithfulness & answer\_relevancy & context\_precision & context\_recall \\
+\midrule
+CICIDS2017 & All & 1815 & 0.950 & 0.460 $\pm$ 0.188 & 0.732 $\pm$ 0.067 & 0.709 $\pm$ 0.248 & 1.000 \\
+CICIDS2017 & LLM label accepted (L2) & 1691 & 0.999 & 0.468 $\pm$ 0.187 & 0.731 $\pm$ 0.064 & 0.717 $\pm$ 0.249 & 1.000 \\
+CICIDS2017 & LLM label rejected (L3) & 124 & 0.282 & 0.360 $\pm$ 0.178 & 0.743 $\pm$ 0.091 & 0.589 $\pm$ 0.192 & 1.000 \\
+RT-IoT22 & All & 1766 & 0.969 & 0.407 $\pm$ 0.180 & 0.731 $\pm$ 0.052 & 0.764 $\pm$ 0.252 & 0.992 $\pm$ 0.092 \\
+RT-IoT22 & LLM label accepted (L2) & 1713 & 0.994 & 0.412 $\pm$ 0.179 & 0.731 $\pm$ 0.052 & 0.771 $\pm$ 0.250 & 0.994 $\pm$ 0.076 \\
+RT-IoT22 & LLM label rejected (L3) & 53 & 0.151 & 0.271 $\pm$ 0.156 & 0.709 $\pm$ 0.041 & 0.538 $\pm$ 0.192 & 0.906 $\pm$ 0.295 \\
+RT-IoT22 & True benign (escalated) & 10 & 0.000 & 0.338 $\pm$ 0.175 & 0.685 $\pm$ 0.059 & 1.000 & 0.000 \\
+WUSTL-EHMS-2020 & All & 260 & 0.458 & 0.241 $\pm$ 0.157 & 0.715 $\pm$ 0.055 & 0.640 $\pm$ 0.229 & 0.712 $\pm$ 0.454 \\
+WUSTL-EHMS-2020 & LLM label accepted (L2) & 177 & 0.667 & 0.255 $\pm$ 0.154 & 0.724 $\pm$ 0.052 & 0.667 $\pm$ 0.236 & 0.667 $\pm$ 0.473 \\
+WUSTL-EHMS-2020 & LLM label rejected (L3) & 83 & 0.012 & 0.211 $\pm$ 0.159 & 0.695 $\pm$ 0.057 & 0.584 $\pm$ 0.204 & 0.807 $\pm$ 0.397 \\
+WUSTL-EHMS-2020 & True benign (escalated) & 74 & 0.000 & 0.235 $\pm$ 0.127 & 0.724 $\pm$ 0.058 & 1.000 & 0.000 \\
+\bottomrule
+\end{tabular}}
+\end{table}

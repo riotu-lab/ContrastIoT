@@ -1,0 +1,55 @@
+{
+ "models": [
+  {
+   "name": "mistral:latest",
+   "model": "mistral:latest",
+   "modified_at": "2026-10-15T09:15:59.321753783Z",
+   "size": 4372824384,
+   "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "llama",
+    "families": [
+     "llama"
+    ],
+    "parameter_size": "7.2B",
+    "quantization_level": "Q4_K_M"
+   }
+  },
+  {
+   "name": "qwen2.5:14b",
+   "model": "qwen2.5:14b",
+   "modified_at": "2026-10-15T08:52:11.948973067Z",
+   "size": 8988124069,
+   "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "qwen2",
+    "families": [
+     "qwen2"
+    ],
+    "parameter_size": "14.8B",
+    "quantization_level": "Q4_K_M"
+   }
+  },
+  {
+   "name": "nomic-embed-text:latest",
+   "model": "nomic-embed-text:latest",
+   "modified_at": "2026-10-14T17:22:00.460039893Z",
+   "size": 274302450,
+   "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+   "details": {
+    "parent_model": "",
+    "format": "gguf",
+    "family": "nomic-bert",
+    "families": [
+     "nomic-bert"
+    ],
+    "parameter_size": "137M",
+    "quantization_level": "F16"
+   }
+  }
+ ]
+}

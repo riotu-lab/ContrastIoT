@@ -1,0 +1,2001 @@
+index,true_label,pred,layer,flagged
+320,Infiltration - Portscan,Infiltration - Portscan,L2,False
+379,FTP-Patator,FTP-Patator,L2,False
+537,DoS GoldenEye,DoS GoldenEye,L2,False
+793,BENIGN,BENIGN,L1,False
+1469,DoS Slowloris,DoS Slowloris,L2,False
+1495,Botnet,Botnet,L2,False
+1806,DoS GoldenEye,DoS GoldenEye,L2,False
+2037,BENIGN,BENIGN,L1,False
+2282,Botnet,Botnet,L2,False
+2578,DoS Slowhttptest,DoS Slowhttptest,L2,False
+3143,Infiltration - Portscan,Infiltration - Portscan,L2,False
+3546,SSH-Patator,SSH-Patator,L2,False
+3761,DoS Slowhttptest,DoS Slowhttptest,L2,False
+4166,Infiltration - Portscan,Infiltration - Portscan,L2,False
+4254,DoS GoldenEye,DoS GoldenEye,L2,False
+4804,BENIGN,BENIGN,L1,False
+5214,Infiltration - Portscan,Infiltration - Portscan,L2,False
+5589,SSH-Patator,SSH-Patator,L2,False
+5641,FTP-Patator,FTP-Patator,L2,False
+5798,DoS GoldenEye,DoS GoldenEye,L2,False
+5822,DoS GoldenEye,DoS GoldenEye,L2,False
+6483,Botnet,Botnet,L2,False
+6772,SSH-Patator,SSH-Patator,L2,False
+7308,DoS GoldenEye,DoS GoldenEye,L2,False
+7587,BENIGN,BENIGN,L1,False
+8009,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+8523,DoS Slowhttptest,DoS Slowhttptest,L2,False
+8647,BENIGN,BENIGN,L1,False
+8657,Botnet,Botnet,L2,False
+9076,Botnet,Botnet,L2,False
+9153,Portscan,Portscan,L3,False
+9264,Portscan,Portscan,L2,False
+9288,DoS Slowloris,DoS Slowloris,L2,False
+9554,Botnet,Botnet,L2,False
+9894,Botnet,Botnet,L2,False
+10078,DoS Slowhttptest,DoS Slowhttptest,L2,False
+10109,SSH-Patator,SSH-Patator,L2,False
+10165,DoS Slowloris,DoS Slowloris,L2,False
+10581,Portscan,Portscan,L3,False
+10882,Portscan,Portscan,L3,False
+10976,DDoS,DDoS,L2,False
+12260,DoS Hulk,DoS Hulk,L2,False
+12413,FTP-Patator,FTP-Patator,L2,False
+13125,DDoS,DDoS,L2,False
+13166,SSH-Patator,SSH-Patator,L2,False
+13323,Botnet,Botnet,L2,False
+13385,DoS Slowloris,DoS Slowloris,L2,False
+13540,DoS Hulk,DoS Hulk,L2,False
+13558,BENIGN,BENIGN,L1,False
+14254,BENIGN,BENIGN,L1,False
+14465,DoS Slowloris,DoS Slowloris,L2,False
+14620,Portscan,Portscan,L2,False
+14713,DoS Slowhttptest,DoS Slowhttptest,L2,False
+14735,BENIGN,BENIGN,L1,False
+14851,DoS Slowloris,DoS Slowloris,L2,False
+14920,Portscan,Portscan,L3,False
+14977,DDoS,DDoS,L2,False
+15119,Portscan,Portscan,L2,False
+15215,DoS Hulk,DoS Hulk,L2,False
+15277,BENIGN,BENIGN,L1,False
+15345,BENIGN,BENIGN,L1,False
+15449,FTP-Patator,FTP-Patator,L2,False
+15519,FTP-Patator,FTP-Patator,L2,False
+15523,DoS Slowloris,DoS Slowloris,L2,False
+15692,DoS GoldenEye,DoS GoldenEye,L2,False
+15834,SSH-Patator,SSH-Patator,L2,False
+15870,DoS GoldenEye,DoS GoldenEye,L2,False
+15889,Infiltration - Portscan,Infiltration - Portscan,L2,False
+16174,DDoS,DDoS,L2,False
+16525,BENIGN,BENIGN,L1,False
+16530,Infiltration - Portscan,Infiltration - Portscan,L2,False
+16547,Infiltration - Portscan,Infiltration - Portscan,L3,False
+16788,Portscan,Portscan,L2,False
+16850,SSH-Patator,SSH-Patator,L2,False
+16969,FTP-Patator,FTP-Patator,L2,False
+16980,FTP-Patator,FTP-Patator,L2,False
+17213,DoS Slowloris,DoS Slowloris,L2,False
+17265,SSH-Patator,SSH-Patator,L2,False
+17292,DoS Hulk,DoS Hulk,L2,False
+17652,FTP-Patator,FTP-Patator,L2,False
+18157,DoS GoldenEye,DoS GoldenEye,L2,False
+18700,Botnet,Botnet,L2,False
+18858,BENIGN,BENIGN,L1,False
+19132,Infiltration - Portscan,Infiltration - Portscan,L2,False
+19561,Botnet,Botnet,L2,False
+19679,FTP-Patator,FTP-Patator,L2,False
+19690,Infiltration - Portscan,Infiltration - Portscan,L2,False
+19853,BENIGN,BENIGN,L1,False
+20076,BENIGN,BENIGN,L1,False
+20404,Infiltration - Portscan,Infiltration - Portscan,L2,False
+20466,SSH-Patator,SSH-Patator,L2,False
+20785,DoS GoldenEye,DoS GoldenEye,L2,False
+20846,FTP-Patator,FTP-Patator,L2,False
+20853,DoS Slowhttptest,DoS Slowhttptest,L2,False
+21030,SSH-Patator,SSH-Patator,L2,False
+21065,Portscan,Portscan,L2,False
+21377,DDoS,DDoS,L2,False
+21433,DoS Slowloris,DoS Slowloris,L2,False
+21472,SSH-Patator,SSH-Patator,L2,False
+21818,FTP-Patator,FTP-Patator,L2,False
+21969,Portscan,Portscan,L3,False
+22230,DDoS,DDoS,L2,False
+22273,DoS Slowhttptest,DoS Slowhttptest,L2,False
+22438,Infiltration - Portscan,Infiltration - Portscan,L2,False
+22751,Portscan,Portscan,L2,False
+22836,BENIGN,BENIGN,L1,False
+22944,FTP-Patator,FTP-Patator,L2,False
+23207,DoS Slowhttptest,DoS Slowhttptest,L2,False
+23260,Portscan,Portscan,L2,False
+23774,DoS Hulk,DoS Hulk,L2,False
+23822,FTP-Patator,FTP-Patator,L2,False
+23827,DoS Hulk,DoS Hulk,L2,False
+24185,Portscan,Portscan,L3,False
+24792,FTP-Patator,FTP-Patator,L2,False
+25240,DoS GoldenEye,DoS GoldenEye,L2,False
+25356,DoS Hulk,DoS Hulk,L2,False
+25511,SSH-Patator,SSH-Patator,L2,False
+25533,DoS GoldenEye,DoS GoldenEye,L2,False
+25557,DDoS,DDoS,L2,False
+26067,Portscan,Portscan,L2,False
+26130,DDoS,DDoS,L2,False
+26324,BENIGN,BENIGN,L1,False
+26441,Infiltration - Portscan,Infiltration - Portscan,L2,False
+27151,DoS Slowloris,DoS Slowloris,L2,False
+27542,DoS GoldenEye,DoS GoldenEye,L2,False
+27646,FTP-Patator,FTP-Patator,L2,False
+28077,Infiltration - Portscan,Infiltration - Portscan,L2,False
+28457,DDoS,DDoS,L2,False
+28778,SSH-Patator,SSH-Patator,L2,False
+28921,DoS Slowloris,DoS Slowloris,L2,False
+28933,DoS Hulk,DoS Hulk,L2,False
+28947,DDoS,DDoS,L2,False
+29008,DoS GoldenEye,DoS GoldenEye,L2,False
+29074,Portscan,Portscan,L2,False
+29082,FTP-Patator,FTP-Patator,L2,False
+29088,DoS Hulk,DoS Hulk,L2,False
+29726,DoS Slowhttptest,DoS Slowhttptest,L2,False
+29870,DoS Slowhttptest,DoS Slowhttptest,L2,False
+30024,FTP-Patator,FTP-Patator,L2,False
+30320,DoS Hulk,DoS Hulk,L2,False
+30458,SSH-Patator,SSH-Patator,L2,False
+30572,DoS Slowhttptest,DoS Slowhttptest,L2,False
+30684,Infiltration - Portscan,Infiltration - Portscan,L3,False
+30745,BENIGN,BENIGN,L1,False
+30905,Infiltration - Portscan,Infiltration - Portscan,L2,False
+31027,DoS GoldenEye,DoS GoldenEye,L2,False
+31038,DDoS,DDoS,L2,False
+31612,BENIGN,BENIGN,L1,False
+31648,DoS Slowhttptest,DoS Slowhttptest,L2,False
+31719,DoS Slowloris,DoS Slowloris,L2,False
+32081,DoS Slowloris,DoS Slowloris,L2,False
+32722,SSH-Patator,SSH-Patator,L2,False
+32887,FTP-Patator,FTP-Patator,L2,False
+32990,DoS Slowhttptest,DoS Slowhttptest,L2,False
+33030,Portscan,Portscan,L3,False
+33122,DDoS,DDoS,L2,False
+33123,DoS Slowhttptest,DoS Slowhttptest,L2,False
+33193,Portscan,Portscan,L2,False
+33260,DoS Slowloris,DoS Slowloris,L2,False
+33340,DoS GoldenEye,DoS GoldenEye,L2,False
+33567,Portscan,Portscan,L3,False
+33748,DDoS,DDoS,L2,False
+34013,FTP-Patator,FTP-Patator,L2,False
+34043,SSH-Patator,SSH-Patator,L2,False
+34158,SSH-Patator,SSH-Patator,L2,False
+34303,BENIGN,BENIGN,L1,False
+34485,BENIGN,BENIGN,L1,False
+34563,DDoS,DDoS,L2,False
+35035,DoS Hulk,DoS Hulk,L2,False
+35037,Infiltration - Portscan,Infiltration - Portscan,L2,False
+35093,DoS Hulk,DoS Hulk,L2,False
+35239,FTP-Patator,FTP-Patator,L2,False
+35568,Portscan,Portscan,L2,False
+36218,DoS GoldenEye,DoS GoldenEye,L2,False
+36282,BENIGN,BENIGN,L1,False
+36330,FTP-Patator,FTP-Patator,L2,False
+36352,Infiltration,Infiltration,L2,False
+36674,DoS Slowloris,DoS Slowloris,L2,False
+36945,Infiltration - Portscan,Infiltration - Portscan,L3,False
+36989,Infiltration - Portscan,Infiltration - Portscan,L2,False
+37429,DoS Slowloris,DoS Slowloris,L2,False
+37636,SSH-Patator,SSH-Patator,L2,False
+37973,Infiltration - Portscan,Infiltration - Portscan,L2,False
+38190,FTP-Patator,FTP-Patator,L2,False
+38273,DoS Hulk,DoS Hulk,L2,False
+38678,DoS GoldenEye,DoS GoldenEye,L2,False
+38801,Botnet,Botnet,L2,False
+38814,DDoS,DDoS,L2,False
+38829,DoS Hulk,DoS Hulk,L2,False
+39217,BENIGN,BENIGN,L1,False
+39230,FTP-Patator,FTP-Patator,L2,False
+39479,Portscan,Portscan,L3,False
+39627,BENIGN,BENIGN,L1,False
+39740,SSH-Patator,SSH-Patator,L2,False
+39783,Botnet,Botnet,L2,False
+40227,FTP-Patator,FTP-Patator,L2,False
+40533,Infiltration - Portscan,Infiltration - Portscan,L2,False
+40651,BENIGN,BENIGN,L1,False
+40863,Infiltration - Portscan,Infiltration - Portscan,L2,False
+40877,SSH-Patator,SSH-Patator,L2,False
+40972,DoS Hulk,DoS Hulk,L2,False
+41038,DDoS,DDoS,L2,False
+41053,DoS Slowhttptest,DoS Slowhttptest,L2,False
+41059,DoS GoldenEye,DoS GoldenEye,L2,False
+41087,FTP-Patator,FTP-Patator,L2,False
+41145,BENIGN,BENIGN,L1,False
+41464,BENIGN,BENIGN,L1,False
+41578,DoS Slowloris,DoS Slowloris,L2,False
+41819,DDoS,DDoS,L2,False
+41870,Botnet,Botnet,L2,False
+42101,DoS Hulk,DoS Hulk,L2,False
+42123,FTP-Patator,FTP-Patator,L2,False
+42248,BENIGN,BENIGN,L1,False
+42350,BENIGN,BENIGN,L1,False
+42418,DoS Slowhttptest,DoS Slowhttptest,L2,False
+42572,DoS GoldenEye,DoS GoldenEye,L2,False
+42708,FTP-Patator,FTP-Patator,L2,False
+43252,FTP-Patator,FTP-Patator,L2,False
+43565,FTP-Patator,FTP-Patator,L2,False
+43676,SSH-Patator,SSH-Patator,L2,False
+44637,DoS Slowhttptest,DoS Slowhttptest,L2,False
+44687,BENIGN,BENIGN,L1,False
+44821,SSH-Patator,SSH-Patator,L2,False
+45116,BENIGN,BENIGN,L1,False
+45219,DoS GoldenEye,DoS GoldenEye,L2,False
+45240,Botnet,Botnet,L2,False
+45303,Portscan,Portscan,L3,False
+45515,DoS GoldenEye,DoS GoldenEye,L2,False
+45556,Infiltration - Portscan,Infiltration - Portscan,L2,False
+45611,DoS Slowloris,DoS Slowloris,L2,False
+45668,DoS Hulk,DoS Hulk,L2,False
+46147,BENIGN,BENIGN,L1,False
+46354,DDoS,DDoS,L2,False
+46398,SSH-Patator,SSH-Patator,L2,False
+46439,DoS Hulk,DoS Hulk,L2,False
+46677,DoS Hulk,DoS Hulk,L2,False
+46688,BENIGN,BENIGN,L1,False
+46691,SSH-Patator,SSH-Patator,L2,False
+46806,SSH-Patator,SSH-Patator,L2,False
+46883,DoS Slowhttptest,DoS Slowhttptest,L2,False
+47138,Botnet,Botnet,L2,False
+47289,Botnet,Botnet,L2,False
+47319,Portscan,Portscan,L3,False
+47416,Portscan,Portscan,L3,False
+47419,FTP-Patator,FTP-Patator,L2,False
+47549,BENIGN,BENIGN,L1,False
+47589,Botnet,Botnet,L2,False
+47769,Infiltration - Portscan,Infiltration - Portscan,L3,False
+48243,DoS Hulk,DoS Hulk,L2,False
+48356,DoS Hulk,DoS Hulk,L2,False
+48371,Infiltration - Portscan,Portscan,L3,False
+48434,FTP-Patator,FTP-Patator,L2,False
+48558,Portscan,Portscan,L2,False
+48716,FTP-Patator,FTP-Patator,L2,False
+48874,DoS Slowloris,DoS Slowloris,L2,False
+48991,Botnet,Botnet,L2,False
+49040,DDoS,DDoS,L2,False
+49112,DoS Hulk,DoS Hulk,L2,False
+49123,DoS Slowhttptest,DoS Slowhttptest,L2,False
+49324,Infiltration - Portscan,Infiltration - Portscan,L2,False
+49386,BENIGN,BENIGN,L1,False
+49510,DoS GoldenEye,DoS GoldenEye,L2,False
+49891,DoS Slowhttptest,DoS Slowhttptest,L2,False
+49933,SSH-Patator,SSH-Patator,L2,False
+50247,DoS Hulk,DoS Hulk,L2,False
+50493,DDoS,DDoS,L2,False
+51179,FTP-Patator,FTP-Patator,L2,False
+51276,Botnet,Botnet,L2,False
+51621,FTP-Patator,FTP-Patator,L2,False
+51875,Infiltration - Portscan,Infiltration - Portscan,L2,False
+52033,BENIGN,BENIGN,L1,False
+52089,DoS Hulk,DoS Hulk,L2,False
+52330,FTP-Patator,FTP-Patator,L2,False
+52476,DoS Hulk,DoS Hulk,L2,False
+52767,DoS Hulk,DoS Hulk,L2,False
+52786,Botnet,Botnet,L2,False
+53166,BENIGN,BENIGN,L1,False
+53291,BENIGN,BENIGN,L1,False
+53303,DoS Slowloris,DoS Slowloris,L2,False
+53381,DoS Slowloris,DoS Slowloris,L2,False
+53434,FTP-Patator,FTP-Patator,L2,False
+53649,SSH-Patator,SSH-Patator,L2,False
+53784,DoS Slowhttptest,DoS Slowhttptest,L2,False
+53800,DoS Slowhttptest,DoS Slowhttptest,L2,False
+54013,DoS GoldenEye,DoS GoldenEye,L2,False
+54243,Portscan,Portscan,L3,False
+54427,Botnet,Botnet,L2,False
+54555,DDoS,DDoS,L2,False
+54749,DoS Slowloris,DoS Slowloris,L2,False
+54959,SSH-Patator,SSH-Patator,L2,False
+55288,DoS GoldenEye,DoS GoldenEye,L2,False
+56456,Portscan,Portscan,L3,False
+56648,BENIGN,BENIGN,L1,False
+56743,DoS GoldenEye,DoS GoldenEye,L2,False
+56842,DoS GoldenEye,DoS GoldenEye,L2,False
+56930,DoS Slowloris,DoS Slowloris,L2,False
+57210,SSH-Patator,SSH-Patator,L2,False
+57488,DoS GoldenEye,DoS GoldenEye,L2,False
+57582,DoS Slowloris,DoS Slowloris,L2,False
+57585,DoS GoldenEye,DoS GoldenEye,L2,False
+57619,DDoS,DDoS,L2,False
+57799,Portscan,Portscan,L2,False
+58196,Portscan,Portscan,L3,False
+58502,DoS Slowloris,DoS Slowloris,L2,False
+58612,Portscan,Portscan,L2,False
+59019,DoS Slowhttptest,DoS Slowhttptest,L2,False
+59034,DoS Slowhttptest,DoS Slowhttptest,L2,False
+59584,DoS Slowhttptest,DoS Slowhttptest,L2,False
+60540,DoS Hulk,DoS Hulk,L2,False
+60911,SSH-Patator,SSH-Patator,L2,False
+61104,Infiltration - Portscan,Infiltration - Portscan,L2,False
+61861,DDoS,DDoS,L2,False
+62178,FTP-Patator,FTP-Patator,L2,False
+62477,DoS GoldenEye,DoS GoldenEye,L2,False
+62574,Infiltration - Portscan,Infiltration - Portscan,L2,False
+62947,DoS Hulk,DoS Hulk,L2,False
+62955,DoS Slowloris,DoS Slowloris,L2,False
+63242,SSH-Patator,SSH-Patator,L2,False
+63341,SSH-Patator,SSH-Patator,L2,False
+63449,DoS Slowloris,DoS Slowloris,L2,False
+63477,DoS Slowhttptest,DoS Slowhttptest,L2,False
+64015,Infiltration - Portscan,Infiltration - Portscan,L3,False
+64302,DoS Slowhttptest,DoS Slowhttptest,L2,False
+64683,DoS Slowhttptest,DoS Slowhttptest,L2,False
+64697,DoS Hulk,DoS Hulk,L2,False
+64746,BENIGN,BENIGN,L1,False
+65050,DoS Slowloris,DoS Slowloris,L2,False
+65116,DoS GoldenEye,DoS GoldenEye,L2,False
+65157,Portscan,Portscan,L2,False
+65170,DoS Slowhttptest,DoS Slowhttptest,L2,False
+65226,DoS GoldenEye,DoS GoldenEye,L2,False
+65466,DDoS,DDoS,L2,False
+65483,SSH-Patator,SSH-Patator,L2,False
+65545,Infiltration,Infiltration,L2,False
+65933,DDoS,DDoS,L2,False
+66083,Portscan,Portscan,L3,False
+67379,Infiltration - Portscan,Infiltration - Portscan,L2,False
+67381,BENIGN,BENIGN,L1,False
+67428,DoS Slowloris,DoS Slowloris,L2,False
+67835,Portscan,Portscan,L2,False
+68082,Botnet,Botnet,L2,False
+68296,Botnet,Botnet,L2,False
+68800,Infiltration - Portscan,Infiltration - Portscan,L2,False
+69049,BENIGN,BENIGN,L1,False
+69099,DoS Hulk,DoS Hulk,L2,False
+69436,Infiltration - Portscan,Portscan,L3,False
+69456,DoS Slowhttptest,DoS Slowhttptest,L2,False
+69542,DoS Slowloris,DoS Slowloris,L2,False
+69569,SSH-Patator,SSH-Patator,L2,False
+69674,Botnet,Botnet,L2,False
+69792,DoS GoldenEye,DoS GoldenEye,L2,False
+69854,DoS GoldenEye,DoS GoldenEye,L2,False
+69886,DoS Slowhttptest,DoS Slowhttptest,L2,False
+69979,Infiltration - Portscan,Infiltration - Portscan,L2,False
+70384,DoS GoldenEye,DoS GoldenEye,L2,False
+70386,DoS Slowhttptest,DoS Slowhttptest,L2,False
+71194,DDoS,DDoS,L2,False
+71228,Portscan,Portscan,L2,False
+71713,DoS Hulk,DoS Hulk,L2,False
+71920,Infiltration - Portscan,Infiltration - Portscan,L2,False
+72032,DoS Slowhttptest,DoS Slowhttptest,L2,False
+72992,BENIGN,BENIGN,L1,False
+73139,DDoS,DDoS,L2,False
+73172,DoS Slowloris,DoS Slowloris,L2,False
+73927,BENIGN,BENIGN,L1,False
+73956,Portscan,Portscan,L3,False
+74035,DoS Hulk,DoS Hulk,L2,False
+74051,FTP-Patator,FTP-Patator,L2,False
+74223,Portscan,Portscan,L3,False
+74226,DoS Hulk,DoS Hulk,L2,False
+74424,FTP-Patator,FTP-Patator,L2,False
+74480,BENIGN,BENIGN,L1,False
+74490,DDoS,DDoS,L2,False
+74544,DoS GoldenEye,DoS GoldenEye,L2,False
+74576,BENIGN,BENIGN,L1,False
+74756,DoS Hulk,DoS Hulk,L2,False
+74832,Botnet,Botnet,L2,False
+74838,DDoS,DDoS,L2,False
+74981,DoS Slowloris,DoS Slowloris,L2,False
+76178,DoS Hulk,DoS Hulk,L2,False
+76283,FTP-Patator,FTP-Patator,L2,False
+76287,SSH-Patator,SSH-Patator,L2,False
+76703,FTP-Patator,FTP-Patator,L2,False
+76884,Botnet,Botnet,L2,False
+77109,SSH-Patator,SSH-Patator,L2,False
+77287,Portscan,Portscan,L2,False
+77323,DoS Hulk,DoS Hulk,L2,False
+77438,Infiltration - Portscan,Infiltration - Portscan,L2,False
+77660,DoS Slowloris,DoS Slowloris,L2,False
+77819,DoS Hulk,DoS Hulk,L2,False
+78217,DoS Slowloris,DoS Slowloris,L2,False
+78550,Web Attack - SQL Injection,DoS GoldenEye,L3,False
+78614,DoS GoldenEye,DoS GoldenEye,L2,False
+79638,Botnet,Botnet,L2,False
+79711,DoS GoldenEye,DoS GoldenEye,L2,False
+79790,SSH-Patator,SSH-Patator,L2,False
+79970,DoS Hulk,DoS Hulk,L2,False
+80212,BENIGN,BENIGN,L1,False
+80321,DDoS,DDoS,L2,False
+80325,DDoS,DDoS,L2,False
+81118,DoS Slowloris,DoS Slowloris,L2,False
+81124,DoS Hulk,DoS Hulk,L2,False
+81242,Infiltration - Portscan,Infiltration - Portscan,L2,False
+81274,Portscan,Portscan,L2,False
+81307,DoS Hulk,DoS Hulk,L2,False
+81308,DoS Slowloris,DoS Slowloris,L2,False
+81341,DoS GoldenEye,DoS GoldenEye,L2,False
+81644,DDoS,DDoS,L2,False
+81777,DoS Hulk,DoS Hulk,L2,False
+81826,DDoS,DDoS,L2,False
+81942,DDoS,DDoS,L2,False
+81975,FTP-Patator,FTP-Patator,L2,False
+82339,SSH-Patator,SSH-Patator,L2,False
+82445,FTP-Patator,FTP-Patator,L2,False
+82469,DoS GoldenEye,DoS GoldenEye,L2,False
+82557,DoS Hulk,DoS Hulk,L2,False
+82662,DoS Slowhttptest,DoS Slowhttptest,L2,False
+82695,DDoS,DDoS,L2,False
+82703,DoS GoldenEye,DoS GoldenEye,L2,False
+83011,BENIGN,BENIGN,L1,False
+83134,Infiltration - Portscan,Infiltration - Portscan,L3,False
+83447,DDoS,DDoS,L2,False
+83553,BENIGN,BENIGN,L1,False
+83625,DoS GoldenEye,DoS GoldenEye,L2,False
+83713,Portscan,Portscan,L3,False
+83754,DoS Hulk,DoS Hulk,L2,False
+83805,DoS GoldenEye,DoS GoldenEye,L2,False
+83913,DDoS,DDoS,L2,False
+84568,DoS Hulk,DoS Hulk,L2,False
+84587,DoS GoldenEye,DoS GoldenEye,L2,False
+84710,DoS Slowhttptest,DoS Slowhttptest,L2,False
+84823,DoS Hulk,DoS Hulk,L2,False
+84865,DoS Hulk,DoS Hulk,L2,False
+85013,DDoS,DDoS,L2,False
+85100,DoS Slowloris,DoS Slowloris,L2,False
+85185,DoS Hulk,DoS Hulk,L2,False
+85315,Portscan,Portscan,L2,False
+85317,Infiltration,Infiltration,L2,False
+85424,FTP-Patator,FTP-Patator,L2,False
+85522,DoS Slowhttptest,DoS Slowhttptest,L2,False
+86471,DoS GoldenEye,DoS GoldenEye,L2,False
+86725,DDoS,DDoS,L2,False
+87262,Portscan,Portscan,L3,False
+87680,Infiltration - Portscan,Infiltration - Portscan,L2,False
+88180,Portscan,Portscan,L2,False
+88509,Botnet,Botnet,L2,False
+88527,SSH-Patator,SSH-Patator,L2,False
+88783,BENIGN,BENIGN,L1,False
+88858,DoS Hulk,DoS Hulk,L2,False
+89103,Infiltration - Portscan,Infiltration - Portscan,L2,False
+89124,Portscan,Portscan,L2,False
+89220,DoS Hulk,DoS Hulk,L2,False
+89404,Infiltration - Portscan,Infiltration - Portscan,L3,False
+89500,DoS Slowhttptest,DoS Slowhttptest,L2,False
+89623,Portscan,Portscan,L3,False
+90257,FTP-Patator,FTP-Patator,L2,False
+90510,BENIGN,BENIGN,L1,False
+90567,DoS Slowhttptest,DoS Slowhttptest,L2,False
+90635,FTP-Patator,FTP-Patator,L2,False
+90692,SSH-Patator,SSH-Patator,L2,False
+90807,BENIGN,BENIGN,L1,False
+91042,Portscan,Portscan,L2,False
+91077,DoS GoldenEye,DoS GoldenEye,L2,False
+91180,DoS Hulk,DoS Hulk,L2,False
+91805,DoS GoldenEye,DoS GoldenEye,L2,False
+92127,DoS Slowloris,DoS Slowloris,L2,False
+92148,DoS Slowhttptest,DoS Slowhttptest,L2,False
+92295,DoS Slowhttptest,DoS Slowhttptest,L2,False
+92398,DoS Slowloris,DoS Slowloris,L2,False
+92869,SSH-Patator,SSH-Patator,L2,False
+93111,DDoS,DDoS,L2,False
+93183,FTP-Patator,FTP-Patator,L2,False
+93702,BENIGN,BENIGN,L1,False
+94119,FTP-Patator,FTP-Patator,L2,False
+94656,DDoS,DDoS,L2,False
+94674,DoS Slowloris,DoS Slowloris,L2,False
+94730,FTP-Patator,FTP-Patator,L2,False
+94802,Infiltration - Portscan,Infiltration - Portscan,L2,False
+94807,Botnet,Botnet,L2,False
+94948,DoS Slowhttptest,DoS Slowhttptest,L2,False
+95023,Infiltration - Portscan,Infiltration - Portscan,L2,False
+95101,DDoS,DDoS,L2,False
+95221,Infiltration - Portscan,Infiltration - Portscan,L2,False
+95332,Portscan,Portscan,L3,False
+95647,SSH-Patator,SSH-Patator,L2,False
+95943,Portscan,Portscan,L3,False
+95967,DoS GoldenEye,DoS GoldenEye,L2,False
+96714,SSH-Patator,SSH-Patator,L2,False
+97031,DDoS,DDoS,L2,False
+97144,Botnet,Botnet,L2,False
+97252,Botnet,Botnet,L2,False
+97547,DoS Slowloris,DoS Slowloris,L2,False
+97620,BENIGN,BENIGN,L1,False
+97632,Botnet,Botnet,L2,False
+97656,DoS Hulk,DoS Hulk,L2,False
+98705,BENIGN,BENIGN,L1,False
+98726,DoS Hulk,DoS Hulk,L2,False
+98873,SSH-Patator,SSH-Patator,L2,False
+98880,SSH-Patator,SSH-Patator,L2,False
+99050,Portscan,Portscan,L3,False
+99140,DoS Slowhttptest,DoS Slowhttptest,L2,False
+99219,FTP-Patator,FTP-Patator,L2,False
+99568,SSH-Patator,SSH-Patator,L2,False
+99824,DoS GoldenEye,DoS GoldenEye,L2,False
+99873,BENIGN,BENIGN,L1,False
+99966,Infiltration - Portscan,Portscan,L3,False
+99995,DoS Slowhttptest,DoS Slowhttptest,L2,False
+100254,DDoS,DDoS,L2,False
+100592,DoS Hulk,DoS Hulk,L2,False
+100694,BENIGN,BENIGN,L1,False
+100777,Infiltration - Portscan,Infiltration - Portscan,L2,False
+100921,BENIGN,BENIGN,L1,False
+101118,DDoS,DDoS,L2,False
+101271,DoS GoldenEye,DoS GoldenEye,L2,False
+101608,DoS GoldenEye,DoS GoldenEye,L2,False
+101993,BENIGN,BENIGN,L1,False
+102236,FTP-Patator,FTP-Patator,L2,False
+102339,SSH-Patator,SSH-Patator,L2,False
+102342,Botnet,Botnet,L2,False
+102414,Infiltration - Portscan,Portscan,L3,False
+102541,DoS Slowloris,DoS Slowloris,L2,False
+103070,Portscan,Portscan,L3,False
+103321,DDoS,DDoS,L2,False
+103340,BENIGN,BENIGN,L1,False
+103364,Infiltration - Portscan,Infiltration - Portscan,L2,False
+104093,DoS Slowhttptest,DoS Slowhttptest,L2,False
+104373,DoS Hulk,DoS Hulk,L2,False
+104826,BENIGN,BENIGN,L1,False
+105327,BENIGN,BENIGN,L1,False
+105357,Botnet,Botnet,L2,False
+105434,Infiltration - Portscan,Infiltration - Portscan,L2,False
+105468,SSH-Patator,SSH-Patator,L2,False
+105469,Portscan,Portscan,L3,False
+106020,DoS GoldenEye,DoS GoldenEye,L2,False
+106289,FTP-Patator,FTP-Patator,L2,False
+106356,DoS Slowloris,DoS Slowloris,L2,False
+106515,DoS Slowhttptest,DoS Slowhttptest,L2,False
+106539,FTP-Patator,FTP-Patator,L2,False
+106716,BENIGN,BENIGN,L1,False
+106835,SSH-Patator,SSH-Patator,L2,False
+106922,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+107287,Botnet,Botnet,L2,False
+107370,DoS Hulk,DoS Hulk,L2,False
+107620,SSH-Patator,SSH-Patator,L2,False
+107657,DoS Slowloris,DoS Slowloris,L2,False
+108092,DoS Hulk,DoS Hulk,L2,False
+108270,Infiltration - Portscan,Infiltration - Portscan,L2,False
+108453,BENIGN,BENIGN,L1,False
+108607,SSH-Patator,SSH-Patator,L2,False
+108841,FTP-Patator,FTP-Patator,L2,False
+109018,DoS Slowloris,DoS Slowloris,L2,False
+109041,DoS Hulk,DoS Hulk,L2,False
+109231,SSH-Patator,SSH-Patator,L2,False
+109258,Infiltration - Portscan,Infiltration - Portscan,L2,False
+109272,Infiltration - Portscan,Infiltration - Portscan,L2,False
+109880,Infiltration,Infiltration,L2,False
+110108,DDoS,DDoS,L2,False
+110189,Portscan,Portscan,L2,False
+110372,Portscan,Portscan,L2,False
+110399,Portscan,Portscan,L2,False
+110552,DoS Slowloris,DoS Slowloris,L2,False
+110904,DoS GoldenEye,DoS GoldenEye,L2,False
+110927,Portscan,Portscan,L2,False
+111180,Infiltration - Portscan,Infiltration - Portscan,L2,False
+111335,DDoS,DDoS,L2,False
+111400,DoS GoldenEye,DoS GoldenEye,L2,False
+111642,DoS Hulk,DoS Hulk,L2,False
+111649,DDoS,DDoS,L2,False
+111837,Infiltration - Portscan,Infiltration - Portscan,L3,False
+112361,DDoS,DDoS,L2,False
+112429,Portscan,Portscan,L3,False
+112639,Portscan,Portscan,L2,False
+112761,DoS Hulk,DoS Hulk,L2,False
+112928,DoS Slowloris,DoS Slowloris,L2,False
+113066,SSH-Patator,SSH-Patator,L2,False
+113283,Botnet,Botnet,L2,False
+113554,DoS GoldenEye,DoS GoldenEye,L2,False
+113777,Botnet,Botnet,L2,False
+114290,DoS GoldenEye,DoS GoldenEye,L2,False
+114326,DoS Slowloris,DoS Slowloris,L2,False
+114361,Botnet,Botnet,L2,False
+114389,FTP-Patator,FTP-Patator,L2,False
+114697,DDoS,DDoS,L2,False
+114818,Botnet,Botnet,L2,False
+114933,DoS Slowloris,DoS Slowloris,L2,False
+114996,Infiltration - Portscan,Infiltration - Portscan,L2,False
+115129,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+115154,FTP-Patator,FTP-Patator,L2,False
+115383,FTP-Patator,FTP-Patator,L2,False
+115503,DoS Slowhttptest,DoS Slowhttptest,L2,False
+115709,DDoS,DDoS,L2,False
+115971,DoS Slowhttptest,DoS Slowhttptest,L2,False
+115991,DoS GoldenEye,DoS GoldenEye,L2,False
+116233,DoS Slowhttptest,DoS Slowhttptest,L2,False
+116543,DoS Slowhttptest,DoS Slowhttptest,L2,False
+116631,Botnet,Botnet,L2,False
+117203,BENIGN,BENIGN,L1,False
+117248,Portscan,Portscan,L2,False
+117368,DoS GoldenEye,DoS GoldenEye,L2,False
+117395,DDoS,DDoS,L2,False
+117477,FTP-Patator,FTP-Patator,L2,False
+117481,FTP-Patator,FTP-Patator,L2,False
+117510,Portscan,Portscan,L3,False
+117512,DoS Hulk,DoS Hulk,L2,False
+117906,BENIGN,BENIGN,L1,False
+117926,DoS Hulk,DoS Hulk,L2,False
+118137,DoS Hulk,DoS Hulk,L2,False
+118361,DoS Hulk,DoS Hulk,L2,False
+118430,Infiltration - Portscan,Infiltration - Portscan,L2,False
+118526,Infiltration - Portscan,Infiltration - Portscan,L2,False
+118581,SSH-Patator,SSH-Patator,L2,False
+118931,DoS Slowloris,DoS Slowloris,L2,False
+119308,Portscan,Portscan,L2,False
+119324,DDoS,DDoS,L2,False
+119535,Infiltration - Portscan,Portscan,L3,False
+119880,Portscan,Portscan,L2,False
+120066,Infiltration - Portscan,Infiltration - Portscan,L2,False
+120088,DoS Slowloris,DoS Slowloris,L2,False
+120396,DoS Slowhttptest,DoS Slowhttptest,L2,False
+120435,FTP-Patator,FTP-Patator,L2,False
+120619,DDoS,DDoS,L2,False
+120630,DDoS,DDoS,L2,False
+121002,FTP-Patator,FTP-Patator,L2,False
+121139,Portscan,Portscan,L2,False
+121434,SSH-Patator,SSH-Patator,L2,False
+122067,Portscan,Portscan,L2,False
+122233,Infiltration - Portscan,Infiltration - Portscan,L2,False
+123165,DoS Slowloris,DoS Slowloris,L2,False
+123378,BENIGN,BENIGN,L1,False
+123380,Web Attack - SQL Injection,Web Attack - SQL Injection,L2,False
+123447,DDoS,DDoS,L2,False
+123507,BENIGN,BENIGN,L1,False
+123698,FTP-Patator,FTP-Patator,L2,False
+123748,DoS Hulk,DoS Hulk,L2,False
+123979,DoS Slowhttptest,DoS Slowhttptest,L2,False
+123984,DoS Hulk,DoS Hulk,L2,False
+124117,Portscan,Portscan,L2,False
+124308,SSH-Patator,SSH-Patator,L2,False
+124340,DoS Hulk,DoS Hulk,L2,False
+124407,BENIGN,BENIGN,L1,False
+124631,DoS Slowhttptest,DoS Slowhttptest,L2,False
+124643,FTP-Patator,FTP-Patator,L2,False
+124772,SSH-Patator,SSH-Patator,L2,False
+125141,DDoS,DDoS,L2,False
+125417,DoS Slowhttptest,DoS Slowhttptest,L2,False
+125576,FTP-Patator,FTP-Patator,L2,False
+125831,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+126102,BENIGN,BENIGN,L1,False
+126434,DoS Slowloris,DoS Slowloris,L2,False
+126861,FTP-Patator,FTP-Patator,L2,False
+127114,DoS Hulk,DoS Hulk,L2,False
+127437,FTP-Patator,FTP-Patator,L2,False
+127599,FTP-Patator,FTP-Patator,L2,False
+127912,DoS Slowloris,DoS Slowloris,L2,False
+128122,FTP-Patator,FTP-Patator,L2,False
+128184,SSH-Patator,SSH-Patator,L2,False
+128243,BENIGN,BENIGN,L1,False
+128367,DoS GoldenEye,DoS GoldenEye,L2,False
+128494,BENIGN,BENIGN,L1,False
+128578,DoS Slowhttptest,DoS Slowhttptest,L2,False
+129030,FTP-Patator,FTP-Patator,L2,False
+129178,SSH-Patator,SSH-Patator,L2,False
+129381,DDoS,DDoS,L2,False
+129810,DoS Hulk,DoS Hulk,L2,False
+130064,Portscan,Portscan,L3,False
+130118,DoS Slowloris,DoS Slowloris,L2,False
+130176,DoS Hulk,DoS Hulk,L2,False
+130194,Botnet,Botnet,L2,False
+130481,Botnet,Botnet,L2,False
+131313,DoS GoldenEye,DoS GoldenEye,L2,False
+131602,DoS GoldenEye,DoS GoldenEye,L2,False
+132259,DDoS,DDoS,L2,False
+132369,DoS Hulk,DoS Hulk,L2,False
+132759,Infiltration - Portscan,Infiltration - Portscan,L2,False
+133003,DoS GoldenEye,DoS GoldenEye,L2,False
+133220,Portscan,Portscan,L3,False
+133488,DoS Hulk,DoS Hulk,L2,False
+133565,DoS Slowloris,DoS Slowloris,L2,False
+133831,BENIGN,BENIGN,L1,False
+134174,DoS GoldenEye,DoS GoldenEye,L2,False
+134264,BENIGN,BENIGN,L1,False
+134307,DDoS,DDoS,L2,False
+134714,BENIGN,BENIGN,L1,False
+134809,DoS Hulk,DoS Hulk,L2,False
+134966,Portscan,Portscan,L2,False
+134982,DoS Slowloris,DoS Slowloris,L2,False
+135054,DoS Hulk,DoS Hulk,L2,False
+135233,DoS Slowhttptest,DoS Slowhttptest,L2,False
+135424,DoS GoldenEye,DoS GoldenEye,L2,False
+136125,Portscan,Portscan,L3,False
+136259,SSH-Patator,SSH-Patator,L2,False
+136696,BENIGN,BENIGN,L1,False
+136809,DDoS,DDoS,L2,False
+137043,Infiltration - Portscan,Infiltration - Portscan,L2,False
+137226,FTP-Patator,FTP-Patator,L2,False
+137544,DoS Slowloris,DoS Slowloris,L2,False
+137933,Infiltration - Portscan,Infiltration - Portscan,L2,False
+138049,Portscan,Portscan,L2,False
+138158,Infiltration,Infiltration,L2,False
+138257,Infiltration - Portscan,Infiltration - Portscan,L2,False
+138480,DoS Hulk,DoS Hulk,L2,False
+138572,DoS Hulk,DoS Hulk,L2,False
+138632,Infiltration - Portscan,Portscan,L3,False
+138705,SSH-Patator,SSH-Patator,L2,False
+139085,DoS Slowloris,DoS Slowloris,L2,False
+139453,DoS GoldenEye,DoS GoldenEye,L2,False
+139512,FTP-Patator,FTP-Patator,L2,False
+139586,DoS GoldenEye,DoS GoldenEye,L2,False
+140484,BENIGN,BENIGN,L1,False
+140799,FTP-Patator,FTP-Patator,L2,False
+140912,Botnet,Botnet,L2,False
+141028,DDoS,DDoS,L2,False
+141134,DDoS,DDoS,L2,False
+141625,DoS Slowloris,DoS Slowloris,L2,False
+142469,DoS GoldenEye,DoS GoldenEye,L2,False
+142757,BENIGN,BENIGN,L1,False
+143240,DoS Slowloris,DoS Slowloris,L2,False
+143523,Portscan,Portscan,L2,False
+143813,DDoS,DDoS,L2,False
+144101,DoS GoldenEye,DoS GoldenEye,L2,False
+144333,DoS GoldenEye,DoS GoldenEye,L2,False
+144341,DDoS,DDoS,L2,False
+144493,DDoS,DDoS,L2,False
+144538,FTP-Patator,FTP-Patator,L2,False
+144555,Portscan,Portscan,L3,False
+145039,DDoS,DDoS,L2,False
+145416,BENIGN,BENIGN,L1,False
+145503,DDoS,DDoS,L2,False
+145697,DoS Slowhttptest,DoS Slowhttptest,L2,False
+145857,Botnet,Botnet,L2,False
+145874,BENIGN,BENIGN,L1,False
+145947,SSH-Patator,SSH-Patator,L2,False
+145964,BENIGN,BENIGN,L1,False
+146003,SSH-Patator,SSH-Patator,L2,False
+146273,Infiltration - Portscan,Infiltration - Portscan,L2,False
+147015,SSH-Patator,SSH-Patator,L2,False
+147166,DoS Slowhttptest,DoS Slowhttptest,L2,False
+147234,DoS Hulk,DoS Hulk,L2,False
+147597,DoS Slowloris,DoS Slowloris,L2,False
+147786,DoS Hulk,DoS Hulk,L2,False
+148019,Botnet,Botnet,L2,False
+148734,DoS Hulk,DoS Hulk,L2,False
+149216,Infiltration - Portscan,Infiltration - Portscan,L2,False
+149367,DoS Hulk,DoS Hulk,L2,False
+149419,BENIGN,BENIGN,L1,False
+149981,DoS Slowloris,DoS Slowloris,L2,False
+150146,Infiltration - Portscan,Infiltration - Portscan,L2,False
+150619,DoS GoldenEye,DoS GoldenEye,L2,False
+150714,BENIGN,BENIGN,L1,False
+150991,DoS GoldenEye,DoS GoldenEye,L2,False
+151317,SSH-Patator,SSH-Patator,L2,False
+151502,SSH-Patator,SSH-Patator,L2,False
+151638,BENIGN,BENIGN,L1,False
+152246,Infiltration - Portscan,Infiltration - Portscan,L2,False
+152311,Infiltration - Portscan,Infiltration - Portscan,L2,False
+152464,FTP-Patator,FTP-Patator,L2,False
+152545,BENIGN,BENIGN,L1,False
+152613,DoS Hulk,DoS Hulk,L2,False
+152720,Infiltration - Portscan,Infiltration - Portscan,L2,False
+152879,SSH-Patator,SSH-Patator,L2,False
+153374,Portscan,Portscan,L2,False
+153497,DDoS,DDoS,L2,False
+154045,Infiltration - Portscan,Portscan,L3,False
+154054,BENIGN,BENIGN,L1,False
+154069,SSH-Patator,SSH-Patator,L2,False
+154480,Web Attack - Brute Force,BENIGN,L1,False
+154701,DoS Slowloris,DoS Slowloris,L2,False
+154761,Botnet,Botnet,L2,False
+154904,BENIGN,BENIGN,L1,False
+155115,Botnet,Botnet,L2,False
+155591,Botnet,Botnet,L2,False
+155674,Infiltration - Portscan,Infiltration - Portscan,L2,False
+155802,Botnet,Botnet,L2,False
+155843,Botnet,Botnet,L2,False
+156375,Infiltration - Portscan,Infiltration - Portscan,L2,False
+156763,DDoS,DDoS,L2,False
+157859,Infiltration - Portscan,Infiltration - Portscan,L2,False
+158611,Portscan,Portscan,L3,False
+158852,DoS Slowhttptest,DoS Slowhttptest,L2,False
+159035,BENIGN,BENIGN,L1,False
+159518,SSH-Patator,SSH-Patator,L2,False
+159777,DDoS,DDoS,L2,False
+159849,DoS Hulk,DoS Hulk,L2,False
+159936,DoS GoldenEye,DoS GoldenEye,L2,False
+160452,DDoS,DDoS,L2,False
+160620,DoS GoldenEye,DoS GoldenEye,L2,False
+160904,DoS Hulk,DoS Hulk,L2,False
+161054,DoS Hulk,DoS Hulk,L2,False
+161061,DoS Hulk,DoS Hulk,L2,False
+161303,DoS Hulk,DoS Hulk,L2,False
+161505,DDoS,DDoS,L2,False
+161587,Botnet,Botnet,L2,False
+161756,DoS GoldenEye,DoS GoldenEye,L2,False
+161845,Infiltration,Infiltration,L2,False
+162286,FTP-Patator,FTP-Patator,L2,False
+162412,DoS Slowhttptest,DoS Slowhttptest,L2,False
+163005,DDoS,DDoS,L2,False
+163384,DoS Slowloris,DoS Slowloris,L2,False
+163538,DoS GoldenEye,DoS GoldenEye,L2,False
+163670,DoS Slowhttptest,DoS Slowhttptest,L2,False
+163681,BENIGN,BENIGN,L1,False
+163840,DoS Hulk,DoS Hulk,L2,False
+164072,Portscan,Portscan,L3,False
+164153,DoS Hulk,DoS Hulk,L2,False
+164161,DoS Hulk,DoS Hulk,L2,False
+164179,FTP-Patator,FTP-Patator,L2,False
+164529,FTP-Patator,FTP-Patator,L2,False
+164613,Portscan,Portscan,L2,False
+165107,Infiltration - Portscan,Portscan,L3,False
+165257,Infiltration - Portscan,Infiltration - Portscan,L2,False
+165345,BENIGN,BENIGN,L1,False
+165577,DoS Slowloris,DoS Slowloris,L2,False
+165731,Infiltration - Portscan,Infiltration - Portscan,L2,False
+166191,DoS Slowloris,DoS Slowloris,L2,False
+166375,Botnet,Botnet,L2,False
+166408,DDoS,DDoS,L2,False
+166727,DoS Slowloris,DoS Slowloris,L2,False
+166796,Portscan,Portscan,L3,False
+167002,DDoS,DDoS,L2,False
+167248,DoS Slowloris,DoS Slowloris,L2,False
+167293,DoS GoldenEye,DoS GoldenEye,L2,False
+167362,BENIGN,BENIGN,L1,False
+167499,DoS Slowhttptest,DoS Slowhttptest,L2,False
+167669,FTP-Patator,FTP-Patator,L2,False
+168182,BENIGN,BENIGN,L1,False
+168223,Infiltration - Portscan,Infiltration - Portscan,L2,False
+168408,DoS Slowhttptest,DoS Slowhttptest,L2,False
+168454,DDoS,DDoS,L2,False
+168955,DoS GoldenEye,DoS GoldenEye,L2,False
+169191,DoS Slowhttptest,DoS Slowhttptest,L2,False
+169220,DoS Slowhttptest,DoS Slowhttptest,L2,False
+169477,SSH-Patator,SSH-Patator,L2,False
+169496,BENIGN,BENIGN,L1,False
+169600,Infiltration - Portscan,Infiltration - Portscan,L2,False
+169939,FTP-Patator,FTP-Patator,L2,False
+170239,Infiltration - Portscan,Infiltration - Portscan,L2,False
+170476,DDoS,DDoS,L2,False
+170636,BENIGN,BENIGN,L1,False
+170848,Portscan,Portscan,L3,False
+170854,Portscan,Portscan,L2,False
+171064,DoS Slowloris,DoS Slowloris,L2,False
+171105,Infiltration - Portscan,Infiltration - Portscan,L2,False
+171257,Infiltration - Portscan,Infiltration - Portscan,L2,False
+171260,DoS Hulk,DoS Hulk,L2,False
+171405,Portscan,Portscan,L3,False
+171594,DoS GoldenEye,DoS GoldenEye,L2,False
+171722,Infiltration - Portscan,Infiltration - Portscan,L2,False
+171929,DoS Slowhttptest,DoS Slowhttptest,L2,False
+172211,DoS Slowhttptest,DoS Slowhttptest,L2,False
+172283,DoS Slowloris,DoS Slowloris,L2,False
+172500,FTP-Patator,FTP-Patator,L2,False
+172571,Infiltration - Portscan,Infiltration - Portscan,L2,False
+172918,BENIGN,BENIGN,L1,False
+172966,FTP-Patator,FTP-Patator,L2,False
+173073,DDoS,DDoS,L2,False
+173365,Botnet,Botnet,L2,False
+173522,DDoS,DDoS,L2,False
+174092,FTP-Patator,FTP-Patator,L2,False
+174404,DoS Hulk,DoS Hulk,L2,False
+174632,DoS Slowloris,DoS Slowloris,L2,False
+175291,DoS Hulk,DoS Hulk,L2,False
+175339,Botnet,Botnet,L2,False
+175365,DoS Hulk,DoS Hulk,L2,False
+175434,BENIGN,BENIGN,L1,False
+175454,DoS Slowloris,DoS Slowloris,L2,False
+175918,Botnet,Botnet,L2,False
+176004,Botnet,Botnet,L2,False
+176427,Portscan,Portscan,L2,False
+176519,Portscan,Portscan,L3,False
+176796,DoS GoldenEye,DoS GoldenEye,L2,False
+177307,Portscan,Portscan,L2,False
+177654,SSH-Patator,SSH-Patator,L2,False
+177749,DoS Slowhttptest,DoS Slowhttptest,L2,False
+177935,DoS GoldenEye,DoS GoldenEye,L2,False
+178195,DoS Hulk,DoS Hulk,L2,False
+178263,DDoS,DDoS,L2,False
+178610,Infiltration - Portscan,Infiltration - Portscan,L2,False
+178806,DoS Slowloris,DoS Slowloris,L2,False
+178884,DoS Hulk,DoS Hulk,L2,False
+178899,Portscan,Portscan,L3,False
+179408,BENIGN,BENIGN,L1,False
+179521,DoS Slowloris,DoS Slowloris,L2,False
+179952,DoS Slowloris,DoS Slowloris,L2,False
+180010,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+180272,DoS Slowhttptest,DoS Slowhttptest,L2,False
+180830,BENIGN,BENIGN,L1,False
+181031,DoS GoldenEye,DoS GoldenEye,L2,False
+181043,FTP-Patator,FTP-Patator,L2,False
+181108,Portscan,Portscan,L2,False
+181159,DoS Slowhttptest,DoS Slowhttptest,L2,False
+182037,DDoS,DDoS,L2,False
+182242,DDoS,DDoS,L2,False
+182565,DoS GoldenEye,DoS GoldenEye,L2,False
+182834,Portscan,Portscan,L3,False
+182840,DoS Hulk,DoS Hulk,L2,False
+183338,FTP-Patator,FTP-Patator,L2,False
+183342,FTP-Patator,FTP-Patator,L2,False
+183607,Infiltration - Portscan,Infiltration - Portscan,L2,False
+183960,FTP-Patator,FTP-Patator,L2,False
+184116,FTP-Patator,FTP-Patator,L2,False
+184624,BENIGN,BENIGN,L1,False
+184675,DoS Slowloris,DoS Slowloris,L2,False
+185051,DoS Slowhttptest,DoS Slowhttptest,L2,False
+185133,DoS Slowhttptest,DoS Slowhttptest,L2,False
+185606,Botnet,Botnet,L2,False
+185764,Infiltration - Portscan,Infiltration - Portscan,L2,False
+186201,SSH-Patator,SSH-Patator,L2,False
+186353,DoS Slowloris,DoS Slowloris,L2,False
+186651,BENIGN,BENIGN,L1,False
+186942,DoS Hulk,DoS Hulk,L2,False
+187208,DDoS,DDoS,L2,False
+187865,SSH-Patator,SSH-Patator,L2,False
+187904,Botnet,Botnet,L2,False
+187970,DoS Slowhttptest,DoS Slowhttptest,L2,False
+187973,DDoS,DDoS,L2,False
+188543,DoS Slowhttptest,DoS Slowhttptest,L2,False
+188996,Portscan,Portscan,L2,False
+189038,DoS GoldenEye,DoS GoldenEye,L2,False
+190443,BENIGN,BENIGN,L1,False
+190956,DoS Slowhttptest,DoS Slowhttptest,L2,False
+191103,DoS Slowhttptest,DoS Slowhttptest,L2,False
+191213,Botnet,Botnet,L2,False
+191502,Portscan,Infiltration - Portscan,L3,False
+191696,FTP-Patator,FTP-Patator,L2,False
+192134,DoS Hulk,DoS Hulk,L2,False
+192189,DoS GoldenEye,DoS GoldenEye,L2,False
+193039,SSH-Patator,SSH-Patator,L2,False
+193406,DoS Slowloris,DoS Slowloris,L2,False
+193684,SSH-Patator,SSH-Patator,L2,False
+193934,Botnet,Botnet,L2,False
+193950,DoS Slowhttptest,DoS Slowhttptest,L2,False
+194697,SSH-Patator,SSH-Patator,L2,False
+194759,BENIGN,BENIGN,L1,False
+195808,FTP-Patator,FTP-Patator,L2,False
+195995,BENIGN,BENIGN,L1,False
+196006,DoS Slowloris,DoS Slowloris,L2,False
+196292,Botnet,Botnet,L2,False
+196470,Infiltration - Portscan,Portscan,L3,False
+197100,DoS Hulk,DoS Hulk,L2,False
+197163,DoS Hulk,DoS Hulk,L2,False
+197214,DoS Hulk,DoS Hulk,L2,False
+197321,DoS Slowloris,DoS Slowloris,L2,False
+197370,DoS Slowloris,DoS Slowloris,L2,False
+197458,FTP-Patator,FTP-Patator,L2,False
+197555,DoS GoldenEye,DoS GoldenEye,L2,False
+197597,DoS Slowhttptest,DoS Slowhttptest,L2,False
+197681,Portscan,Portscan,L3,False
+198120,FTP-Patator,FTP-Patator,L2,False
+198122,DoS Slowhttptest,DoS Slowhttptest,L2,False
+198961,FTP-Patator,FTP-Patator,L2,False
+198982,DoS Slowhttptest,DoS Slowhttptest,L2,False
+199035,DoS GoldenEye,DoS GoldenEye,L2,False
+199045,DoS Slowhttptest,DoS Slowhttptest,L2,False
+199640,DoS Slowhttptest,DoS Slowhttptest,L2,False
+199875,Portscan,Portscan,L2,False
+199977,FTP-Patator,FTP-Patator,L2,False
+200069,Portscan,Portscan,L2,False
+200309,Infiltration - Portscan,Infiltration - Portscan,L2,False
+200676,Infiltration - Portscan,Portscan,L3,False
+200868,DoS Slowloris,DoS Slowloris,L2,False
+201203,SSH-Patator,SSH-Patator,L2,False
+201302,DoS GoldenEye,DoS GoldenEye,L2,False
+201350,SSH-Patator,SSH-Patator,L2,False
+201893,DDoS,DDoS,L2,False
+202327,DDoS,DDoS,L2,False
+202706,DoS Slowloris,DoS Slowloris,L2,False
+202729,SSH-Patator,SSH-Patator,L2,False
+202751,DoS Slowhttptest,DoS Slowhttptest,L2,False
+202762,BENIGN,BENIGN,L1,False
+202775,BENIGN,BENIGN,L1,False
+202956,DDoS,DDoS,L2,False
+203009,DoS Hulk,DoS Hulk,L2,False
+203038,DoS Slowhttptest,DoS Slowhttptest,L2,False
+203040,DoS Slowloris,DoS Slowloris,L2,False
+203219,DoS Hulk,DoS Hulk,L2,False
+203317,Portscan,Portscan,L2,False
+203856,DoS Slowhttptest,DoS Slowhttptest,L2,False
+204090,SSH-Patator,SSH-Patator,L2,False
+204097,BENIGN,BENIGN,L1,False
+204311,Portscan,Portscan,L2,False
+204486,DoS GoldenEye,DoS GoldenEye,L2,False
+204504,BENIGN,BENIGN,L1,False
+204616,SSH-Patator,SSH-Patator,L2,False
+205077,DoS Slowhttptest,DoS Slowhttptest,L2,False
+205292,Portscan,Portscan,L3,False
+205354,Infiltration - Portscan,Infiltration - Portscan,L2,False
+205380,DDoS,DDoS,L2,False
+205414,DoS Slowloris,DoS Slowloris,L2,False
+205470,SSH-Patator,SSH-Patator,L2,False
+206093,Infiltration - Portscan,Infiltration - Portscan,L2,False
+206534,DDoS,DDoS,L2,False
+206688,DDoS,DDoS,L2,False
+206771,SSH-Patator,SSH-Patator,L2,False
+207071,DoS Slowloris,DoS Slowloris,L2,False
+207543,FTP-Patator,FTP-Patator,L2,False
+207721,DoS Slowloris,DoS Slowloris,L2,False
+208009,DoS Slowhttptest,DoS Slowhttptest,L2,False
+208069,DoS Slowhttptest,DoS Slowhttptest,L2,False
+208728,SSH-Patator,SSH-Patator,L2,False
+208905,Infiltration - Portscan,Portscan,L3,True
+208965,DoS Slowloris,DoS Slowloris,L2,False
+209032,DoS Slowhttptest,DoS Slowhttptest,L2,False
+209039,DDoS,DDoS,L2,False
+209394,Infiltration - Portscan,Infiltration - Portscan,L2,False
+209471,DoS Slowhttptest,DoS Slowhttptest,L2,False
+209742,FTP-Patator,FTP-Patator,L2,False
+209825,Botnet,Botnet,L2,False
+209829,DoS Hulk,DoS Hulk,L2,False
+209946,DoS GoldenEye,DoS GoldenEye,L2,False
+210125,DoS GoldenEye,DoS GoldenEye,L2,False
+210458,FTP-Patator,FTP-Patator,L2,False
+210494,SSH-Patator,SSH-Patator,L2,False
+210821,DDoS,DDoS,L2,False
+210850,FTP-Patator,FTP-Patator,L2,False
+210954,DDoS,DDoS,L2,False
+211157,Infiltration - Portscan,Infiltration - Portscan,L2,False
+211721,DoS GoldenEye,DoS GoldenEye,L2,False
+211966,Infiltration - Portscan,Infiltration - Portscan,L2,False
+212046,Portscan,Portscan,L2,False
+212251,DoS GoldenEye,DoS GoldenEye,L2,False
+212352,FTP-Patator,FTP-Patator,L2,False
+212925,FTP-Patator,FTP-Patator,L2,False
+213018,DDoS,DDoS,L2,False
+213323,DDoS,DDoS,L2,False
+213424,Infiltration - Portscan,Infiltration - Portscan,L3,False
+213438,DDoS,DDoS,L2,False
+213633,Botnet,Botnet,L2,False
+213636,Infiltration - Portscan,Portscan,L3,False
+213682,Infiltration - Portscan,Infiltration - Portscan,L2,False
+214290,SSH-Patator,SSH-Patator,L2,False
+215032,DDoS,DDoS,L2,False
+215070,BENIGN,BENIGN,L1,False
+215109,DoS Slowloris,DoS Slowloris,L2,False
+215804,FTP-Patator,FTP-Patator,L2,False
+216845,DoS Slowloris,DoS Slowloris,L2,False
+217027,DoS Slowhttptest,DoS Slowhttptest,L2,False
+217246,DoS GoldenEye,DoS GoldenEye,L2,False
+217375,DoS GoldenEye,DoS GoldenEye,L2,False
+217650,DoS Slowloris,DoS Slowloris,L2,False
+217732,Portscan,Portscan,L2,False
+217856,DoS Hulk,DoS Hulk,L2,False
+218231,BENIGN,BENIGN,L1,False
+218503,SSH-Patator,SSH-Patator,L2,False
+218517,DoS Slowhttptest,DoS Slowhttptest,L3,True
+218570,DoS Slowloris,DoS Slowloris,L2,False
+218803,Infiltration - Portscan,Infiltration - Portscan,L2,False
+219377,FTP-Patator,FTP-Patator,L2,False
+219452,Infiltration - Portscan,Infiltration - Portscan,L2,False
+219462,BENIGN,BENIGN,L1,False
+220048,DoS Hulk,DoS Hulk,L2,False
+220200,DoS Slowhttptest,DoS Slowhttptest,L2,False
+220755,Botnet,Botnet,L2,False
+221041,SSH-Patator,SSH-Patator,L2,False
+221151,DoS Slowhttptest,DoS Slowhttptest,L2,False
+221426,SSH-Patator,SSH-Patator,L2,False
+221690,FTP-Patator,FTP-Patator,L2,False
+222357,DoS Hulk,DoS Hulk,L2,False
+222461,DDoS,DDoS,L2,False
+222902,Infiltration - Portscan,Infiltration - Portscan,L2,False
+223114,DDoS,DDoS,L2,False
+223185,DDoS,DDoS,L2,False
+223323,SSH-Patator,SSH-Patator,L2,False
+223705,BENIGN,BENIGN,L1,False
+223772,Botnet,Botnet,L2,False
+223816,Portscan,Portscan,L2,False
+224244,DoS Hulk,DoS Hulk,L2,False
+224568,FTP-Patator,FTP-Patator,L2,False
+224760,Botnet,Botnet,L2,False
+225200,DDoS,DDoS,L2,False
+225284,Botnet,Botnet,L2,False
+226366,Infiltration - Portscan,Infiltration - Portscan,L2,False
+226519,Portscan,Portscan,L3,False
+226836,DoS GoldenEye,DoS GoldenEye,L2,False
+226891,DoS Slowloris,DoS Slowloris,L2,False
+227680,Infiltration - Portscan,Infiltration - Portscan,L2,False
+228010,BENIGN,BENIGN,L1,False
+228268,Heartbleed,Heartbleed,L2,False
+228451,BENIGN,BENIGN,L1,False
+228991,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+229383,FTP-Patator,FTP-Patator,L2,False
+229486,DoS Slowloris,DoS Slowloris,L2,False
+229624,DoS Slowloris,DoS Slowloris,L2,False
+229691,BENIGN,BENIGN,L1,False
+230103,DDoS,DDoS,L2,False
+230298,Infiltration - Portscan,Infiltration - Portscan,L2,False
+230882,SSH-Patator,SSH-Patator,L2,False
+230899,Portscan,Portscan,L3,False
+231035,Botnet,Botnet,L2,False
+231540,Infiltration - Portscan,Infiltration - Portscan,L2,False
+231557,DoS GoldenEye,DoS GoldenEye,L2,False
+231683,DoS Slowloris,DoS Slowloris,L2,False
+231796,Infiltration - Portscan,Infiltration - Portscan,L2,False
+232520,DoS Slowhttptest,DoS Slowhttptest,L2,False
+232773,DoS Slowhttptest,DoS Slowhttptest,L2,False
+232782,Botnet,Botnet,L2,False
+232998,DoS Slowloris,DoS Slowloris,L2,False
+233577,DoS Slowloris,DoS Slowloris,L2,False
+233761,SSH-Patator,SSH-Patator,L2,False
+233822,Infiltration - Portscan,Infiltration - Portscan,L2,False
+233898,SSH-Patator,SSH-Patator,L2,False
+234267,SSH-Patator,SSH-Patator,L2,False
+234713,Botnet,Botnet,L2,False
+234766,DoS GoldenEye,DoS GoldenEye,L2,False
+235017,DDoS,DDoS,L2,False
+235239,BENIGN,BENIGN,L1,False
+235902,DoS Slowloris,DoS Slowloris,L2,False
+236117,Portscan,Portscan,L2,False
+236150,BENIGN,BENIGN,L1,False
+236430,SSH-Patator,SSH-Patator,L2,False
+236927,FTP-Patator,FTP-Patator,L2,False
+237234,DDoS,DDoS,L2,False
+237332,DoS Slowhttptest,DoS Slowhttptest,L2,False
+237418,Botnet,Botnet,L2,False
+237527,DoS GoldenEye,DoS GoldenEye,L2,False
+237715,DoS Slowhttptest,DoS Slowhttptest,L2,False
+237756,FTP-Patator,FTP-Patator,L2,False
+237956,Infiltration - Portscan,Infiltration - Portscan,L3,False
+237968,DoS Hulk,DoS Hulk,L2,False
+238143,Portscan,Portscan,L3,False
+238390,DoS Slowloris,DoS Slowloris,L2,False
+238576,Infiltration - Portscan,Infiltration - Portscan,L2,False
+238637,Portscan,Portscan,L2,False
+239579,DoS GoldenEye,DoS GoldenEye,L2,False
+239625,SSH-Patator,SSH-Patator,L2,False
+240066,DDoS,DDoS,L2,False
+240198,Botnet,Botnet,L2,False
+240294,SSH-Patator,SSH-Patator,L2,False
+240378,FTP-Patator,FTP-Patator,L2,False
+240411,DDoS,DDoS,L2,False
+240584,DoS Slowloris,DoS Slowloris,L2,False
+241220,DDoS,DDoS,L2,False
+241282,DoS Slowhttptest,DoS Slowhttptest,L2,False
+241394,DoS GoldenEye,DoS GoldenEye,L2,False
+241495,DoS Slowloris,DoS Slowloris,L2,False
+241953,BENIGN,BENIGN,L1,False
+242260,DDoS,DDoS,L2,False
+242466,DoS Slowhttptest,DoS Slowhttptest,L2,False
+242704,FTP-Patator,FTP-Patator,L2,False
+242775,Portscan,Portscan,L2,False
+243018,Infiltration - Portscan,Infiltration - Portscan,L2,False
+243307,BENIGN,BENIGN,L1,False
+243311,DoS Slowloris,DoS Slowloris,L2,False
+243413,DoS Hulk,DoS Hulk,L2,False
+243534,Portscan,Portscan,L3,False
+243698,Portscan,Portscan,L3,False
+243733,FTP-Patator,FTP-Patator,L2,False
+243904,DoS Slowloris,DoS Slowloris,L2,False
+243970,DoS GoldenEye,DoS GoldenEye,L2,False
+244183,Botnet,Botnet,L2,False
+244473,Portscan,Portscan,L2,False
+244990,DoS Slowhttptest,DoS Slowhttptest,L2,False
+245056,DDoS,DDoS,L2,False
+245069,Portscan,Portscan,L2,False
+245186,FTP-Patator,FTP-Patator,L2,False
+245798,DoS Slowloris,DoS Slowloris,L2,False
+245855,BENIGN,BENIGN,L1,False
+245956,DoS Slowhttptest,DoS Slowhttptest,L2,False
+246297,DoS Hulk,DoS Hulk,L2,False
+246344,DoS Hulk,DoS Hulk,L2,False
+246656,BENIGN,BENIGN,L1,False
+247584,Botnet,Botnet,L2,False
+247905,Portscan,Portscan,L2,False
+248058,DoS GoldenEye,DoS GoldenEye,L2,False
+248181,DoS GoldenEye,DoS GoldenEye,L2,False
+248279,Infiltration - Portscan,Infiltration - Portscan,L2,False
+248788,Botnet,Botnet,L2,False
+249043,Infiltration - Portscan,Infiltration - Portscan,L2,False
+249080,DoS Slowloris,DoS Slowloris,L2,False
+249156,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+249160,FTP-Patator,FTP-Patator,L2,False
+249354,FTP-Patator,FTP-Patator,L2,False
+249456,FTP-Patator,FTP-Patator,L2,False
+249547,DoS Hulk,DoS Hulk,L2,False
+249767,BENIGN,BENIGN,L1,False
+249932,DDoS,DDoS,L2,False
+249943,DoS GoldenEye,DoS GoldenEye,L2,False
+250065,BENIGN,BENIGN,L1,False
+250233,DoS Slowloris,DoS Slowloris,L2,False
+250397,SSH-Patator,SSH-Patator,L2,False
+250415,Portscan,Portscan,L2,False
+250531,DoS GoldenEye,DoS GoldenEye,L2,False
+250556,FTP-Patator,FTP-Patator,L2,False
+250836,Infiltration - Portscan,Infiltration - Portscan,L2,False
+251247,FTP-Patator,FTP-Patator,L2,False
+251449,DoS GoldenEye,DoS GoldenEye,L2,False
+251509,DoS Slowhttptest,DoS Slowhttptest,L2,False
+251613,DoS GoldenEye,DoS GoldenEye,L2,False
+251674,SSH-Patator,SSH-Patator,L2,False
+251705,Portscan,Portscan,L3,False
+251745,FTP-Patator,FTP-Patator,L2,False
+252059,DoS Slowhttptest,DoS Slowhttptest,L2,False
+252183,SSH-Patator,SSH-Patator,L2,False
+252233,DoS GoldenEye,DoS GoldenEye,L2,False
+252391,Infiltration - Portscan,Infiltration - Portscan,L2,False
+252449,SSH-Patator,SSH-Patator,L2,False
+252461,DoS Hulk,DoS Hulk,L2,False
+252574,DoS GoldenEye,DoS GoldenEye,L2,False
+252780,DoS Hulk,DoS Hulk,L2,False
+253115,DoS Slowloris,DoS Slowloris,L2,False
+253150,DoS Hulk,DoS Hulk,L2,False
+253224,BENIGN,BENIGN,L1,False
+253482,DDoS,DDoS,L2,False
+253564,DDoS,DDoS,L2,False
+253748,DoS GoldenEye,DoS GoldenEye,L2,False
+253904,BENIGN,BENIGN,L1,False
+255110,DoS GoldenEye,DoS GoldenEye,L2,False
+255187,Infiltration - Portscan,Infiltration - Portscan,L2,False
+255315,FTP-Patator,FTP-Patator,L2,False
+255384,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+255527,Portscan,Portscan,L2,False
+255925,DoS GoldenEye,DoS GoldenEye,L2,False
+256060,DDoS,DDoS,L2,False
+256569,DoS Hulk,DoS Hulk,L2,False
+256701,BENIGN,BENIGN,L1,False
+257007,BENIGN,BENIGN,L1,False
+257131,FTP-Patator,FTP-Patator,L2,False
+257341,Botnet,Botnet,L2,False
+257404,DoS GoldenEye,DoS GoldenEye,L2,False
+257799,BENIGN,BENIGN,L1,False
+258077,Web Attack - XSS,Web Attack - XSS,L2,False
+258136,BENIGN,BENIGN,L1,False
+258428,DoS GoldenEye,DoS GoldenEye,L2,False
+258615,DoS Slowloris,DoS Slowloris,L2,False
+258653,BENIGN,BENIGN,L1,False
+259153,Infiltration - Portscan,Infiltration - Portscan,L2,False
+259420,Portscan,Portscan,L2,False
+259718,DoS GoldenEye,DoS GoldenEye,L2,False
+259887,Botnet,Botnet,L2,False
+260467,DoS Slowloris,DoS Slowloris,L2,False
+261387,SSH-Patator,SSH-Patator,L2,False
+261511,Infiltration - Portscan,Infiltration - Portscan,L2,False
+261681,DDoS,DDoS,L2,False
+262232,Infiltration - Portscan,Infiltration - Portscan,L2,False
+262276,FTP-Patator,FTP-Patator,L2,False
+262361,FTP-Patator,FTP-Patator,L2,False
+262409,DoS GoldenEye,DoS GoldenEye,L2,False
+262533,DoS Slowloris,DoS Slowloris,L2,False
+262668,DoS Hulk,DoS Hulk,L2,False
+262871,DoS GoldenEye,DoS GoldenEye,L2,False
+262991,DoS GoldenEye,DoS GoldenEye,L2,False
+263120,DoS GoldenEye,DoS GoldenEye,L2,False
+263262,SSH-Patator,SSH-Patator,L2,False
+263284,Portscan,Portscan,L2,False
+263370,BENIGN,BENIGN,L1,False
+263593,DDoS,DDoS,L2,False
+263737,FTP-Patator,FTP-Patator,L2,False
+263877,SSH-Patator,SSH-Patator,L2,False
+263884,DoS GoldenEye,DoS GoldenEye,L2,False
+264067,Infiltration - Portscan,Infiltration - Portscan,L2,False
+264384,DoS GoldenEye,DoS GoldenEye,L2,False
+264491,BENIGN,BENIGN,L1,False
+264603,Infiltration - Portscan,Infiltration - Portscan,L2,False
+264704,Infiltration - Portscan,Infiltration - Portscan,L2,False
+264718,FTP-Patator,FTP-Patator,L2,False
+264804,FTP-Patator,FTP-Patator,L2,False
+265578,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+266394,DoS Slowhttptest,DoS Slowhttptest,L2,False
+266470,Portscan,Portscan,L2,False
+266600,DoS GoldenEye,DoS GoldenEye,L2,False
+266763,Portscan,Portscan,L2,False
+266768,BENIGN,BENIGN,L1,False
+266880,FTP-Patator,FTP-Patator,L2,False
+267704,Portscan,Portscan,L3,False
+268299,DoS Hulk,DoS Hulk,L2,False
+268382,Portscan,Portscan,L3,False
+268652,DoS Slowhttptest,DoS Slowhttptest,L2,False
+269173,DoS Slowhttptest,DoS Slowhttptest,L2,False
+269329,FTP-Patator,FTP-Patator,L2,False
+269516,DoS Slowloris,DoS Slowloris,L2,False
+270128,SSH-Patator,SSH-Patator,L2,False
+270244,DoS GoldenEye,DoS GoldenEye,L2,False
+271347,SSH-Patator,SSH-Patator,L2,False
+271676,SSH-Patator,SSH-Patator,L2,False
+272162,BENIGN,BENIGN,L1,False
+272194,DoS GoldenEye,DoS GoldenEye,L2,False
+272210,BENIGN,BENIGN,L1,False
+272543,SSH-Patator,SSH-Patator,L2,False
+272607,Infiltration - Portscan,Infiltration - Portscan,L2,False
+272803,SSH-Patator,SSH-Patator,L2,False
+273929,Infiltration - Portscan,Infiltration - Portscan,L3,False
+274153,FTP-Patator,FTP-Patator,L2,False
+274290,Portscan,Portscan,L3,False
+274801,DDoS,DDoS,L2,False
+275001,SSH-Patator,SSH-Patator,L2,False
+275067,Botnet,Botnet,L2,False
+275103,SSH-Patator,SSH-Patator,L2,False
+275401,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+275541,FTP-Patator,FTP-Patator,L2,False
+275653,DDoS,DDoS,L2,False
+275808,Portscan,Portscan,L2,False
+275879,Infiltration - Portscan,Infiltration - Portscan,L2,False
+275892,DoS Slowhttptest,DoS Slowhttptest,L2,False
+275923,FTP-Patator,FTP-Patator,L2,False
+276512,DDoS,DDoS,L2,False
+276640,SSH-Patator,SSH-Patator,L2,False
+276980,Botnet,Botnet,L2,False
+277340,DoS Slowhttptest,DoS Slowhttptest,L2,False
+277354,DoS Slowloris,DoS Slowloris,L2,False
+277446,DoS GoldenEye,DoS GoldenEye,L2,False
+277914,DDoS,DDoS,L2,False
+278016,FTP-Patator,FTP-Patator,L2,False
+278606,Botnet,Botnet,L2,False
+278632,DoS GoldenEye,DoS GoldenEye,L2,False
+278648,Botnet,Botnet,L2,False
+278840,Portscan,Portscan,L3,False
+278914,Portscan,Portscan,L3,False
+278958,DoS Hulk,DoS Hulk,L2,False
+279198,DoS Slowhttptest,DoS Slowhttptest,L2,False
+279323,BENIGN,BENIGN,L1,False
+279383,DoS Slowloris,DoS Slowloris,L2,False
+279523,FTP-Patator,FTP-Patator,L2,False
+279592,BENIGN,BENIGN,L1,False
+279603,DoS Slowloris,DoS Slowloris,L2,False
+280054,Portscan,Infiltration - Portscan,L2,False
+280111,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+280693,BENIGN,BENIGN,L1,False
+281163,DoS Slowhttptest,DoS Slowhttptest,L2,False
+281300,Botnet,Botnet,L2,False
+281396,Infiltration - Portscan,Infiltration - Portscan,L2,False
+281488,DoS Slowhttptest,DoS Slowhttptest,L2,False
+281672,DoS Hulk,DoS Hulk,L2,False
+282243,DoS Slowloris,DoS Slowloris,L2,False
+282500,FTP-Patator,FTP-Patator,L2,False
+282722,Botnet,Botnet,L2,False
+282774,BENIGN,BENIGN,L1,False
+282955,Infiltration - Portscan,Infiltration - Portscan,L2,False
+283053,Botnet,Botnet,L2,False
+283100,SSH-Patator,SSH-Patator,L2,False
+283434,Botnet,Botnet,L2,False
+283794,DoS Slowhttptest,DoS Slowhttptest,L2,False
+284125,SSH-Patator,SSH-Patator,L2,False
+284133,DoS Hulk,DoS Hulk,L2,False
+284137,Botnet,Botnet,L2,False
+284155,Botnet,Botnet,L2,False
+284426,DoS Hulk,DoS Hulk,L2,False
+284884,Portscan,Portscan,L2,False
+284952,DoS Hulk,DoS Hulk,L2,False
+284991,Botnet,Botnet,L2,False
+285035,Portscan,Portscan,L2,False
+285118,SSH-Patator,SSH-Patator,L2,False
+285266,DoS Hulk,DoS Hulk,L2,False
+285304,Portscan,Portscan,L2,False
+285539,SSH-Patator,SSH-Patator,L2,False
+285641,DoS Slowhttptest,DoS Slowhttptest,L2,False
+286163,DoS GoldenEye,DoS GoldenEye,L2,False
+286282,DoS Slowhttptest,DoS Slowhttptest,L2,False
+286462,DDoS,DDoS,L2,False
+286661,DoS Slowhttptest,DoS Slowhttptest,L2,False
+287128,FTP-Patator,FTP-Patator,L2,False
+287220,DDoS,DDoS,L2,False
+287470,DoS Slowhttptest,DoS Slowhttptest,L2,False
+287960,FTP-Patator,FTP-Patator,L2,False
+288768,DoS GoldenEye,DoS GoldenEye,L2,False
+288788,FTP-Patator,FTP-Patator,L2,False
+288860,DDoS,DDoS,L2,False
+288968,DoS GoldenEye,DoS GoldenEye,L2,False
+289054,DoS Hulk,DoS Hulk,L2,False
+289072,DDoS,DDoS,L2,False
+289131,Infiltration - Portscan,Infiltration - Portscan,L3,False
+289326,Portscan,Portscan,L2,False
+290696,DoS GoldenEye,DoS GoldenEye,L2,False
+290807,SSH-Patator,SSH-Patator,L2,False
+290813,DoS Hulk,DoS Hulk,L2,False
+290986,DDoS,DDoS,L2,False
+291222,DoS GoldenEye,DoS GoldenEye,L2,False
+291270,BENIGN,BENIGN,L1,False
+291308,DoS Hulk,DoS Hulk,L2,False
+291311,BENIGN,BENIGN,L1,False
+291332,BENIGN,BENIGN,L1,False
+291372,Botnet,Botnet,L2,False
+291681,BENIGN,BENIGN,L1,False
+291829,SSH-Patator,SSH-Patator,L2,False
+292026,FTP-Patator,FTP-Patator,L2,False
+292344,DoS Slowhttptest,DoS Slowhttptest,L2,False
+292348,DDoS,DDoS,L2,False
+292410,DoS Slowhttptest,DoS Slowhttptest,L2,False
+292448,DoS Hulk,DoS Hulk,L2,False
+292671,BENIGN,BENIGN,L1,False
+292698,Botnet,Botnet,L2,False
+292878,Portscan,Portscan,L3,False
+292974,DoS GoldenEye,DoS GoldenEye,L2,False
+293055,BENIGN,BENIGN,L1,False
+293190,DoS Slowhttptest,DoS Slowhttptest,L2,False
+293284,DoS Slowhttptest,DoS Slowhttptest,L2,False
+293339,DoS Hulk,DoS Hulk,L2,False
+293388,SSH-Patator,SSH-Patator,L2,False
+293551,SSH-Patator,SSH-Patator,L2,False
+293596,Infiltration - Portscan,Infiltration - Portscan,L2,False
+293658,DDoS,DDoS,L2,False
+294571,Infiltration - Portscan,Infiltration - Portscan,L2,False
+294637,Portscan,Portscan,L3,False
+294715,DoS Slowhttptest,DoS Slowhttptest,L2,False
+294858,SSH-Patator,SSH-Patator,L2,False
+295069,DoS Slowloris,DoS Slowloris,L2,False
+295103,DoS Slowhttptest,DoS Slowhttptest,L2,False
+295116,DoS Slowloris,DoS Slowloris,L2,False
+295117,DoS Slowhttptest,DoS Slowhttptest,L2,False
+295223,DoS Slowhttptest,DoS Slowhttptest,L2,False
+295302,DoS Slowhttptest,DoS Slowhttptest,L2,False
+295317,Infiltration - Portscan,Infiltration - Portscan,L2,False
+295368,DoS Slowhttptest,DoS Slowhttptest,L2,False
+295414,SSH-Patator,SSH-Patator,L2,False
+295431,Botnet,Botnet,L2,False
+295861,DDoS,DDoS,L2,False
+295981,DoS Slowhttptest,DoS Slowhttptest,L2,False
+296424,DoS Hulk,DoS Hulk,L2,False
+296459,Portscan,Portscan,L3,False
+296475,DoS Slowloris,DoS Slowloris,L2,False
+296961,Infiltration - Portscan,Infiltration - Portscan,L2,False
+297189,DoS GoldenEye,DoS GoldenEye,L2,False
+297463,DoS GoldenEye,DoS GoldenEye,L2,False
+297526,SSH-Patator,SSH-Patator,L2,False
+297585,BENIGN,BENIGN,L1,False
+297887,DoS GoldenEye,DoS GoldenEye,L2,False
+298097,DoS Slowhttptest,DoS Slowhttptest,L2,False
+298208,DDoS,DDoS,L2,False
+298383,Portscan,Portscan,L2,False
+298446,Infiltration - Portscan,Infiltration - Portscan,L2,False
+298583,DoS Slowhttptest,DoS Slowhttptest,L2,False
+298772,Heartbleed,Heartbleed,L2,False
+298794,Infiltration - Portscan,Infiltration - Portscan,L2,False
+298804,FTP-Patator,FTP-Patator,L2,False
+299377,DoS Slowhttptest,DoS Slowhttptest,L2,False
+299407,DoS Slowloris,DoS Slowloris,L2,False
+299709,Portscan,Portscan,L2,False
+299739,DoS Slowhttptest,DoS Slowhttptest,L2,False
+299785,DDoS,DDoS,L2,False
+300146,DoS Slowloris,DoS Slowloris,L2,False
+300163,DoS Slowloris,DoS Slowloris,L2,False
+300731,DoS Hulk,DoS Hulk,L2,False
+300971,Portscan,Portscan,L3,False
+301005,FTP-Patator,FTP-Patator,L2,False
+301971,DDoS,DDoS,L2,False
+302025,DoS Hulk,DoS Hulk,L2,False
+302124,Botnet,Botnet,L2,False
+302257,FTP-Patator,FTP-Patator,L2,False
+302637,Infiltration - Portscan,Infiltration - Portscan,L2,False
+302660,Portscan,Portscan,L2,False
+302714,FTP-Patator,FTP-Patator,L2,False
+303051,DoS Slowhttptest,DoS Slowhttptest,L2,False
+303063,Portscan,Portscan,L2,False
+303203,DoS GoldenEye,DoS GoldenEye,L2,False
+303369,Web Attack - XSS,Web Attack - XSS,L2,False
+303426,Portscan,Portscan,L3,False
+303694,DoS Hulk,DoS Hulk,L2,False
+303804,Portscan,Portscan,L2,False
+303905,BENIGN,BENIGN,L1,False
+304578,SSH-Patator,SSH-Patator,L2,False
+304610,SSH-Patator,SSH-Patator,L2,False
+304640,BENIGN,BENIGN,L1,False
+304707,DDoS,DDoS,L2,False
+305071,Infiltration - Portscan,Infiltration - Portscan,L2,False
+305361,BENIGN,BENIGN,L1,False
+305560,DoS Slowloris,DoS Slowloris,L2,False
+305570,DDoS,DDoS,L2,False
+305720,DoS GoldenEye,DoS GoldenEye,L2,False
+306016,DDoS,DDoS,L2,False
+306316,FTP-Patator,FTP-Patator,L2,False
+306479,Portscan,Portscan,L2,False
+306543,DoS GoldenEye,DoS GoldenEye,L2,False
+306552,DoS Hulk,DoS Hulk,L2,False
+306993,Infiltration - Portscan,Infiltration - Portscan,L2,False
+307081,Portscan,Portscan,L3,False
+307199,DDoS,DDoS,L2,False
+307553,DoS Slowhttptest,DoS Slowhttptest,L2,False
+307763,DoS Slowhttptest,DoS Slowhttptest,L2,False
+309341,Infiltration - Portscan,Portscan,L3,False
+309735,BENIGN,BENIGN,L1,False
+310031,DoS GoldenEye,DoS GoldenEye,L2,False
+310170,DoS Slowhttptest,DoS Slowhttptest,L2,False
+310183,DoS Slowhttptest,DoS Slowhttptest,L2,False
+310218,DoS Hulk,DoS Hulk,L2,False
+311994,DoS Hulk,DoS Hulk,L2,False
+312288,DoS Slowhttptest,DoS Slowhttptest,L2,False
+312300,DDoS,DDoS,L2,False
+312308,SSH-Patator,SSH-Patator,L2,False
+312616,DoS Slowloris,DoS Slowloris,L2,False
+312834,Infiltration - Portscan,Infiltration - Portscan,L2,False
+313026,Botnet,Botnet,L2,False
+313029,DoS Slowhttptest,DoS Slowhttptest,L2,False
+313492,Botnet,Botnet,L2,False
+313514,FTP-Patator,FTP-Patator,L2,False
+313618,SSH-Patator,SSH-Patator,L2,False
+313805,FTP-Patator,FTP-Patator,L2,False
+314027,Infiltration - Portscan,Infiltration - Portscan,L2,False
+314322,SSH-Patator,SSH-Patator,L2,False
+314551,FTP-Patator,FTP-Patator,L2,False
+315504,DoS Slowloris,DoS Slowloris,L2,False
+317053,BENIGN,BENIGN,L1,False
+317174,SSH-Patator,SSH-Patator,L2,False
+317609,DoS Hulk,DoS Hulk,L2,False
+317703,Portscan,Portscan,L2,False
+317746,DoS Hulk,DoS Hulk,L2,False
+317765,DDoS,DDoS,L2,False
+317819,DoS Hulk,DoS Hulk,L2,False
+317995,DoS Slowhttptest,DoS Slowhttptest,L2,False
+318278,Infiltration - Portscan,Infiltration - Portscan,L2,False
+318325,Botnet,Botnet,L2,False
+318357,DoS Slowloris,DoS Slowloris,L2,False
+318410,DoS Hulk,DoS Hulk,L2,False
+319423,DoS Slowloris,DoS Slowloris,L2,False
+319600,DoS GoldenEye,DoS GoldenEye,L2,False
+319602,BENIGN,BENIGN,L1,False
+319612,FTP-Patator,FTP-Patator,L2,False
+319844,Infiltration - Portscan,Infiltration - Portscan,L2,False
+320105,SSH-Patator,SSH-Patator,L2,False
+320718,BENIGN,BENIGN,L1,False
+320744,Botnet,Botnet,L2,False
+320752,FTP-Patator,FTP-Patator,L2,False
+320878,DoS GoldenEye,DoS GoldenEye,L2,False
+320981,SSH-Patator,SSH-Patator,L2,False
+321186,DoS Hulk,DoS Hulk,L2,False
+321190,FTP-Patator,FTP-Patator,L2,False
+321439,DoS Slowhttptest,DoS Slowhttptest,L2,False
+321573,Infiltration - Portscan,Portscan,L3,False
+321772,SSH-Patator,SSH-Patator,L2,False
+321938,BENIGN,BENIGN,L1,False
+322073,DoS Hulk,DoS Hulk,L2,False
+322138,SSH-Patator,SSH-Patator,L2,False
+322156,DDoS,DDoS,L2,False
+322308,DDoS,DDoS,L2,False
+322490,Infiltration - Portscan,Infiltration - Portscan,L2,False
+322502,Portscan,Infiltration - Portscan,L3,False
+323051,Portscan,Portscan,L3,False
+323078,DDoS,DDoS,L2,False
+323358,DoS GoldenEye,DoS GoldenEye,L2,False
+323394,DoS Slowhttptest,DoS Slowhttptest,L2,False
+323614,DoS Slowhttptest,DoS Slowhttptest,L2,False
+323815,Infiltration - Portscan,Infiltration - Portscan,L2,False
+323853,SSH-Patator,SSH-Patator,L2,False
+323990,DoS Slowloris,DoS Slowloris,L2,False
+324059,Infiltration - Portscan,Infiltration - Portscan,L2,False
+324263,BENIGN,BENIGN,L1,False
+324553,FTP-Patator,FTP-Patator,L2,False
+324769,DoS Slowloris,DoS Slowloris,L2,False
+324977,Portscan,Portscan,L2,False
+324994,Botnet,Botnet,L2,False
+325192,Botnet,Botnet,L2,False
+325809,DoS Slowhttptest,DoS Slowhttptest,L2,False
+325810,Portscan,Portscan,L2,False
+325909,Botnet,Botnet,L2,False
+326011,Portscan,Portscan,L2,False
+326345,FTP-Patator,FTP-Patator,L2,False
+326680,DoS Slowloris,DoS Slowloris,L2,False
+326982,BENIGN,BENIGN,L1,False
+327316,SSH-Patator,SSH-Patator,L2,False
+327469,DoS GoldenEye,DoS GoldenEye,L2,False
+327508,Web Attack - XSS,Web Attack - XSS,L2,False
+327626,DoS Slowloris,DoS Slowloris,L2,False
+327724,DoS Slowhttptest,DoS Slowhttptest,L2,False
+328016,DoS Slowloris,DoS Slowloris,L2,False
+328676,DoS Slowhttptest,DoS Slowhttptest,L2,False
+328706,DoS Slowloris,DoS Slowloris,L2,False
+328731,DoS Slowhttptest,DoS Slowhttptest,L2,False
+328740,Portscan,Infiltration - Portscan,L3,False
+328882,Portscan,Portscan,L3,False
+329093,DoS Slowloris,DoS Slowloris,L2,False
+329470,DoS Slowloris,DoS Slowloris,L2,False
+329732,SSH-Patator,SSH-Patator,L2,False
+329805,DoS Slowhttptest,DoS Slowhttptest,L2,False
+330098,DoS Slowloris,DoS Slowloris,L2,False
+330116,Botnet,Botnet,L2,False
+330422,Infiltration - Portscan,Infiltration - Portscan,L3,False
+330860,Botnet,Botnet,L2,False
+330957,DoS Hulk,DoS Hulk,L2,False
+330972,DoS GoldenEye,DoS GoldenEye,L2,False
+331178,Portscan,Portscan,L2,False
+331280,BENIGN,BENIGN,L1,False
+331555,FTP-Patator,FTP-Patator,L2,False
+331666,DoS Slowloris,DoS Slowloris,L2,False
+331690,FTP-Patator,FTP-Patator,L2,False
+332147,Portscan,Portscan,L3,False
+332428,SSH-Patator,SSH-Patator,L2,False
+332576,Infiltration - Portscan,Infiltration - Portscan,L2,False
+332714,Infiltration - Portscan,Portscan,L3,False
+332738,BENIGN,BENIGN,L1,False
+332848,DoS GoldenEye,DoS GoldenEye,L2,False
+332989,DoS Slowloris,DoS Slowloris,L2,False
+333144,DoS GoldenEye,DoS GoldenEye,L2,False
+333614,SSH-Patator,SSH-Patator,L2,False
+333916,BENIGN,BENIGN,L1,False
+333977,DDoS,DDoS,L2,False
+333998,DDoS,DDoS,L2,False
+334225,DoS GoldenEye,DoS GoldenEye,L2,False
+334278,Infiltration - Portscan,Infiltration - Portscan,L3,False
+334529,Botnet,Botnet,L2,False
+334765,SSH-Patator,SSH-Patator,L2,False
+335702,DoS Slowloris,DoS Slowloris,L2,False
+335736,DoS Hulk,DoS Hulk,L2,False
+335903,Portscan,Portscan,L2,False
+336102,DoS GoldenEye,DoS GoldenEye,L2,False
+336479,DoS GoldenEye,DoS GoldenEye,L2,False
+336772,DoS Slowloris,DoS Slowloris,L2,False
+336836,FTP-Patator,FTP-Patator,L2,False
+336841,SSH-Patator,SSH-Patator,L2,False
+337036,Portscan,Portscan,L2,False
+337220,SSH-Patator,SSH-Patator,L2,False
+337509,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+337565,FTP-Patator,FTP-Patator,L2,False
+337819,SSH-Patator,SSH-Patator,L2,False
+337976,DoS Slowhttptest,DoS Slowhttptest,L2,False
+337994,FTP-Patator,FTP-Patator,L2,False
+338335,BENIGN,BENIGN,L1,False
+338416,FTP-Patator,FTP-Patator,L2,False
+338928,Infiltration - Portscan,Infiltration - Portscan,L2,False
+339078,DoS Hulk,DoS Hulk,L2,False
+339312,DoS Slowhttptest,DoS Slowhttptest,L2,False
+339381,Portscan,Portscan,L2,False
+339478,Portscan,Portscan,L2,False
+339631,Portscan,Portscan,L2,False
+339743,DoS Hulk,DoS Hulk,L2,False
+340054,Botnet,Botnet,L2,False
+340150,DoS Hulk,DoS Hulk,L2,False
+340172,DoS Slowhttptest,DoS Slowhttptest,L2,False
+340383,DoS GoldenEye,DoS GoldenEye,L2,False
+340393,DoS Hulk,DoS Hulk,L2,False
+340398,Web Attack - XSS,Web Attack - XSS,L2,False
+340495,DDoS,DDoS,L2,False
+340580,SSH-Patator,SSH-Patator,L2,False
+340590,DoS Hulk,DoS Hulk,L2,False
+340653,DoS Slowloris,DoS Slowloris,L2,False
+340924,DoS Hulk,DoS Hulk,L2,False
+340992,DoS GoldenEye,DoS GoldenEye,L2,False
+341178,SSH-Patator,SSH-Patator,L2,False
+341186,DoS Slowloris,DoS Slowloris,L2,False
+341256,DoS GoldenEye,DoS GoldenEye,L2,False
+341296,SSH-Patator,SSH-Patator,L2,False
+341302,BENIGN,BENIGN,L1,False
+341559,DoS Hulk,DoS Hulk,L2,False
+341588,Botnet,Botnet,L2,False
+341631,DoS Slowhttptest,DoS Slowhttptest,L2,False
+341748,SSH-Patator,SSH-Patator,L2,False
+341799,SSH-Patator,SSH-Patator,L2,False
+341964,Botnet,Botnet,L2,False
+342073,Web Attack - Brute Force,Web Attack - Brute Force,L2,False
+342190,DoS Hulk,DoS Hulk,L2,False
+342267,SSH-Patator,SSH-Patator,L2,False
+342424,DoS Slowhttptest,DoS Slowhttptest,L2,False
+342427,Portscan,Portscan,L3,False
+342461,Portscan,Portscan,L3,False
+342958,Portscan,Portscan,L2,False
+343193,DDoS,DDoS,L2,False
+343421,DoS GoldenEye,DoS GoldenEye,L2,False
+343677,Portscan,Portscan,L3,False
+343859,DDoS,DDoS,L2,False
+343941,DoS Slowhttptest,DoS Slowhttptest,L2,False
+344449,SSH-Patator,SSH-Patator,L2,False
+344608,Botnet,Botnet,L2,False
+344777,DoS Slowloris,DoS Slowloris,L2,False
+344901,DDoS,DDoS,L2,False
+345242,SSH-Patator,SSH-Patator,L2,False
+346218,FTP-Patator,FTP-Patator,L2,False
+346305,Portscan,Portscan,L2,False
+347073,DoS GoldenEye,DoS GoldenEye,L2,False
+347224,DoS Slowloris,DoS Slowloris,L2,False
+347632,SSH-Patator,SSH-Patator,L2,False
+347762,DoS Slowhttptest,DoS Slowhttptest,L2,False
+347836,DoS Slowhttptest,DoS Slowhttptest,L2,False
+347861,DDoS,DDoS,L2,False
+347904,DoS GoldenEye,DoS GoldenEye,L2,False
+348224,DoS GoldenEye,DoS GoldenEye,L2,False
+348300,BENIGN,BENIGN,L1,False
+348381,Infiltration - Portscan,Infiltration - Portscan,L2,False
+348505,Portscan,Portscan,L3,False
+348550,DoS GoldenEye,DoS GoldenEye,L2,False
+348799,SSH-Patator,SSH-Patator,L2,False
+349261,Infiltration - Portscan,Infiltration - Portscan,L2,False
+349601,DDoS,DDoS,L2,False
+350192,BENIGN,BENIGN,L1,False
+350446,DoS Hulk,DoS Hulk,L2,False
+350915,DoS Hulk,DoS Hulk,L2,False
+351049,DoS Hulk,DoS Hulk,L2,False
+351195,DDoS,DDoS,L2,False
+351379,DoS Slowhttptest,DoS Slowhttptest,L2,False
+351661,Portscan,Infiltration - Portscan,L2,False
+351884,Portscan,Portscan,L3,False
+351986,DoS Hulk,DoS Hulk,L2,False
+352050,FTP-Patator,FTP-Patator,L2,False
+352413,DoS GoldenEye,DoS GoldenEye,L2,False
+352752,FTP-Patator,FTP-Patator,L2,False
+352944,Botnet,Botnet,L2,False
+353236,Botnet,Botnet,L2,False
+353519,DoS Hulk,DoS Hulk,L2,False
+353570,Infiltration - Portscan,Infiltration - Portscan,L2,False
+353956,DDoS,DDoS,L2,False
+354283,DDoS,DDoS,L2,False
+354410,DDoS,DDoS,L2,False
+354425,SSH-Patator,SSH-Patator,L2,False
+354546,DoS Hulk,DoS Hulk,L2,False
+354576,BENIGN,BENIGN,L1,False
+354639,DoS Slowloris,DoS Slowloris,L2,False
+354668,DoS Slowhttptest,DoS Slowhttptest,L2,False
+354789,BENIGN,BENIGN,L1,False
+355101,SSH-Patator,SSH-Patator,L2,False
+355150,Portscan,Portscan,L3,False
+355193,SSH-Patator,SSH-Patator,L2,False
+355411,DoS Hulk,DoS Hulk,L2,False
+355736,DoS GoldenEye,DoS GoldenEye,L2,False
+355805,FTP-Patator,FTP-Patator,L2,False
+356061,DoS Hulk,DoS Hulk,L2,False
+356166,DoS Slowhttptest,DoS Slowhttptest,L2,False
+356354,Botnet,Botnet,L2,False
+356595,BENIGN,BENIGN,L1,False
+356687,BENIGN,BENIGN,L1,False
+356694,DoS Hulk,DoS Hulk,L2,False
+356697,Infiltration - Portscan,Infiltration - Portscan,L2,False
+357059,Infiltration - Portscan,Portscan,L3,False
+357199,DoS GoldenEye,DoS GoldenEye,L2,False
+357489,DoS Slowloris,DoS Slowloris,L2,False
+357775,DDoS,DDoS,L2,False
+357778,BENIGN,BENIGN,L1,False
+358243,SSH-Patator,SSH-Patator,L2,False
+358615,SSH-Patator,SSH-Patator,L2,False
+358709,FTP-Patator,FTP-Patator,L2,False
+358717,DoS Hulk,DoS Hulk,L2,False
+358907,Infiltration - Portscan,Infiltration - Portscan,L2,False
+358982,DDoS,DDoS,L2,False
+359198,Infiltration - Portscan,Infiltration - Portscan,L2,False
+359610,DoS GoldenEye,DoS GoldenEye,L2,False
+360404,Infiltration - Portscan,Infiltration - Portscan,L2,False
+360424,DoS Slowloris,DoS Slowloris,L2,False
+360557,DoS GoldenEye,DoS GoldenEye,L2,False
+360599,SSH-Patator,SSH-Patator,L2,False
+361244,DoS Slowhttptest,DoS Slowhttptest,L2,False
+361463,DDoS,DDoS,L2,False
+361644,DoS Slowhttptest,DoS Slowhttptest,L2,False
+362111,FTP-Patator,FTP-Patator,L2,False
+362131,Portscan,Portscan,L3,False
+362775,DoS Slowhttptest,DoS Slowhttptest,L2,False
+362870,FTP-Patator,FTP-Patator,L2,False
+363121,DoS Slowhttptest,DoS Slowhttptest,L2,False
+364188,DoS Hulk,DoS Hulk,L2,False
+364215,DDoS,DDoS,L2,False
+364240,DoS Slowloris,DoS Slowloris,L2,False
+364706,Infiltration - Portscan,Infiltration - Portscan,L2,False
+364809,SSH-Patator,SSH-Patator,L2,False
+365115,DoS Slowhttptest,DoS Slowhttptest,L2,False
+365544,DoS Slowhttptest,DoS Slowhttptest,L2,False
+365908,Portscan,Portscan,L3,False
+365919,DoS Slowloris,DoS Slowloris,L2,False
+366230,BENIGN,BENIGN,L1,False
+366427,DoS Slowloris,DoS Slowloris,L2,False
+366609,Infiltration - Portscan,Infiltration - Portscan,L2,False
+366693,DoS Slowloris,DoS Slowloris,L2,False
+366723,SSH-Patator,SSH-Patator,L2,False
+366739,DDoS,DDoS,L2,False
+366861,FTP-Patator,FTP-Patator,L2,False
+367452,Infiltration - Portscan,Infiltration - Portscan,L2,False
+367495,Botnet,Botnet,L2,False
+367544,DoS Slowhttptest,DoS Slowhttptest,L2,False
+367552,DoS GoldenEye,DoS GoldenEye,L2,False
+368049,SSH-Patator,SSH-Patator,L2,False
+369025,DDoS,DDoS,L2,False
+369368,Botnet,Botnet,L2,False
+369728,DoS Slowhttptest,DoS Slowhttptest,L2,False
+369741,DoS Hulk,DoS Hulk,L2,False
+369865,DoS Slowloris,DoS Slowloris,L2,False
+370153,DoS Slowloris,DoS Slowloris,L2,False
+370839,FTP-Patator,FTP-Patator,L2,False
+370979,DoS Hulk,DoS Hulk,L2,False
+371549,DoS Slowhttptest,DoS Slowhttptest,L2,False
+371656,FTP-Patator,FTP-Patator,L2,False
+371968,Portscan,Portscan,L3,False
+372894,SSH-Patator,SSH-Patator,L2,False
+372919,Portscan,Portscan,L3,False
+373027,DoS Hulk,DoS Hulk,L2,False
+373356,Botnet,Botnet,L2,False
+373552,DoS Slowloris,DoS Slowloris,L2,False
+373654,DoS Slowloris,DoS Slowloris,L2,False
+374144,FTP-Patator,FTP-Patator,L2,False
+374451,BENIGN,BENIGN,L1,False
+374650,DoS GoldenEye,DoS GoldenEye,L2,False
+374774,Infiltration - Portscan,Infiltration - Portscan,L3,False
+375287,SSH-Patator,SSH-Patator,L2,False
+375429,Infiltration - Portscan,Infiltration - Portscan,L3,False
+375668,DoS GoldenEye,DoS GoldenEye,L2,False
+375741,Infiltration - Portscan,Infiltration - Portscan,L2,False
+375968,BENIGN,BENIGN,L1,False
+376371,DoS Hulk,DoS Hulk,L2,False
+376547,BENIGN,BENIGN,L1,False
+376672,Portscan,Portscan,L2,False
+376687,DoS Hulk,DoS Hulk,L2,False
+376863,DoS Slowloris,DoS Slowloris,L2,False
+377588,DDoS,DDoS,L2,False
+377643,DoS Slowhttptest,DoS Slowhttptest,L2,False
+377764,DoS Slowhttptest,DoS Slowhttptest,L2,False
+377919,DoS Slowhttptest,DoS Slowhttptest,L2,False
+378323,DoS Hulk,DoS Hulk,L2,False
+378405,Infiltration - Portscan,Infiltration - Portscan,L2,False
+378508,Botnet,Botnet,L2,False
+378969,DDoS,DDoS,L2,False
+378993,Infiltration - Portscan,Portscan,L3,False
+379465,DoS Hulk,DoS Hulk,L2,False
+379539,FTP-Patator,FTP-Patator,L2,False
+379661,FTP-Patator,FTP-Patator,L2,False
+379809,DDoS,DDoS,L2,False
+379835,DoS Slowloris,DoS Slowloris,L2,False
+379929,DoS GoldenEye,DoS GoldenEye,L2,False
+380046,FTP-Patator,FTP-Patator,L2,False
+380089,Portscan,Portscan,L2,False
+380109,Portscan,Portscan,L2,False
+380565,DDoS,DDoS,L2,False
+380658,DoS GoldenEye,DoS GoldenEye,L2,False
+380827,Portscan,Portscan,L2,False
+380943,Botnet,Botnet,L2,False
+381159,Portscan,Portscan,L3,False
+381291,DoS Hulk,DoS Hulk,L2,False
+381293,DoS GoldenEye,DoS GoldenEye,L2,False
+381556,SSH-Patator,SSH-Patator,L2,False
+381959,Portscan,Portscan,L2,False
+381971,DoS Slowloris,DoS Slowloris,L2,False
+382268,DoS Hulk,DoS Hulk,L2,False
+382389,DoS Slowloris,DoS Slowloris,L2,False
+382522,DoS Hulk,DoS Hulk,L2,False
+382533,BENIGN,BENIGN,L1,False
+382564,DoS Hulk,DoS Hulk,L2,False
+382712,Botnet,Botnet,L2,False
+383487,Portscan,Portscan,L3,False
+383507,DoS Slowloris,DoS Slowloris,L2,False
+383833,Infiltration - Portscan,Infiltration - Portscan,L2,False
+384358,BENIGN,BENIGN,L1,False
+385020,BENIGN,BENIGN,L1,False
+385025,FTP-Patator,FTP-Patator,L2,False
+385582,Portscan,Portscan,L2,False
+385754,DoS GoldenEye,DoS GoldenEye,L2,False
+385827,DoS Slowloris,DoS Slowloris,L2,False
+385870,DoS Slowloris,DoS Slowloris,L2,False
+385931,SSH-Patator,SSH-Patator,L2,False
+386022,DoS GoldenEye,DoS GoldenEye,L2,False
+386128,Portscan,Portscan,L3,False
+386133,DoS Hulk,DoS Hulk,L2,False
+386739,DoS Slowhttptest,DoS Slowhttptest,L2,False
+386907,DDoS,DDoS,L2,False
+387067,FTP-Patator,FTP-Patator,L2,False
+387215,DoS Hulk,DoS Hulk,L2,False
+387394,Botnet,Botnet,L2,False
+388015,DoS Hulk,DoS Hulk,L2,False
+388113,DDoS,DDoS,L2,False
+388346,DoS Hulk,DoS Hulk,L2,False
+389103,DoS GoldenEye,DoS GoldenEye,L2,False
+389348,Botnet,Botnet,L2,False
+390058,DDoS,DDoS,L2,False
+390090,SSH-Patator,SSH-Patator,L2,False
+390461,Botnet,Botnet,L2,False
+390577,DoS GoldenEye,DoS GoldenEye,L2,False
+390726,DoS Hulk,DoS Hulk,L2,False
+390837,SSH-Patator,SSH-Patator,L2,False
+390843,FTP-Patator,FTP-Patator,L2,False
+391012,DoS Slowloris,DoS Slowloris,L2,False
+391237,SSH-Patator,SSH-Patator,L2,False
+391364,DoS Hulk,DoS Hulk,L2,False
+391829,DDoS,DDoS,L2,False
+391831,FTP-Patator,FTP-Patator,L2,False
+391875,DDoS,DDoS,L2,False
+392059,DoS Slowloris,DoS Slowloris,L2,False
+392276,DoS GoldenEye,DoS GoldenEye,L2,False
+392306,BENIGN,BENIGN,L1,False
+392675,DoS Slowhttptest,DoS Slowhttptest,L2,False
+393296,DoS GoldenEye,DoS GoldenEye,L2,False
+393551,SSH-Patator,SSH-Patator,L2,False
+393729,DoS Slowloris,DoS Slowloris,L2,False
+393771,DoS GoldenEye,DoS GoldenEye,L2,False
+394280,DDoS,DDoS,L2,False
+394392,SSH-Patator,SSH-Patator,L2,False
+394462,DDoS,DDoS,L2,False
+394536,SSH-Patator,SSH-Patator,L2,False
+394971,DoS Slowloris,DoS Slowloris,L2,False
+395185,FTP-Patator,FTP-Patator,L2,False
+395338,Infiltration - Portscan,Infiltration - Portscan,L2,False
+395634,Infiltration - Portscan,Portscan,L3,True
+396102,Botnet,Botnet,L2,False
+396321,BENIGN,BENIGN,L1,False
+396375,FTP-Patator,FTP-Patator,L2,False
+396627,DoS Slowloris,DoS Slowloris,L2,False
+396644,BENIGN,BENIGN,L1,False
+396745,DoS GoldenEye,DoS GoldenEye,L2,False
+396824,Botnet,Botnet,L2,False
+396908,DoS Slowloris,DoS Slowloris,L2,False
+397124,Portscan,Portscan,L3,False
+397662,Botnet,Botnet,L2,False
+398104,DoS Slowhttptest,DoS Slowhttptest,L2,False
+398298,Portscan,Portscan,L3,False
+398423,DoS Slowhttptest,DoS Slowhttptest,L2,False
+398542,Infiltration,BENIGN,L1,False
+398978,Portscan,Portscan,L2,False
+399028,FTP-Patator,FTP-Patator,L2,False
+399105,Botnet,Botnet,L2,False
+399278,Portscan,Portscan,L3,False
+399484,DDoS,DDoS,L2,False
+399501,DDoS,DDoS,L2,False
+399579,DoS Slowloris,DoS Slowloris,L2,False
+399754,DDoS,DDoS,L2,False
+400045,FTP-Patator,FTP-Patator,L2,False
+400264,DDoS,DDoS,L2,False
+400549,Infiltration - Portscan,Infiltration - Portscan,L2,False
+400659,SSH-Patator,SSH-Patator,L2,False
+400739,DoS GoldenEye,DoS GoldenEye,L2,False
+400839,DoS Hulk,DoS Hulk,L2,False
+400950,Infiltration - Portscan,Infiltration - Portscan,L3,False
+401041,SSH-Patator,SSH-Patator,L2,False
+401086,DoS GoldenEye,DoS GoldenEye,L2,False
+401182,Portscan,Portscan,L2,False
+401483,SSH-Patator,SSH-Patator,L2,False
+401617,DoS Slowloris,DoS Slowloris,L2,False
+401698,DoS Hulk,DoS Hulk,L2,False
+402098,DoS Slowloris,DoS Slowloris,L2,False
+402377,DoS Slowloris,DoS Slowloris,L2,False
+402411,DoS Slowloris,DoS Slowloris,L2,False
+402462,FTP-Patator,FTP-Patator,L2,False
+402861,DoS Slowloris,DoS Slowloris,L2,False
+402975,DoS Hulk,DoS Hulk,L2,False
+403151,FTP-Patator,FTP-Patator,L2,False
+403516,DoS Slowhttptest,DoS Slowhttptest,L2,False
+403610,SSH-Patator,SSH-Patator,L2,False
+404050,Botnet,Botnet,L2,False
+404184,DoS Slowhttptest,DoS Slowhttptest,L2,False
+404255,Web Attack - SQL Injection,Web Attack - SQL Injection,L3,False
+404413,SSH-Patator,SSH-Patator,L2,False
+404485,SSH-Patator,SSH-Patator,L2,False
+404524,DoS Hulk,DoS Hulk,L2,False
+404530,BENIGN,BENIGN,L1,False
+404556,Botnet,Botnet,L2,False
+404812,Botnet,Botnet,L2,False
+404912,DoS Hulk,DoS Hulk,L2,False
+404923,DDoS,DDoS,L2,False
+405196,DoS Slowloris,DoS Slowloris,L2,False
+405549,Portscan,Portscan,L3,False
+406097,DoS Slowloris,DoS Slowloris,L2,False
+406125,Infiltration - Portscan,Infiltration - Portscan,L2,False
+406204,Infiltration - Portscan,Infiltration - Portscan,L2,False
+406537,DDoS,DDoS,L2,False
+407076,Portscan,Portscan,L2,False
+407441,DoS Slowloris,DoS Slowloris,L2,False
+407449,DoS GoldenEye,DoS GoldenEye,L2,False
+407574,DoS Slowhttptest,DoS Slowhttptest,L2,False
+407659,BENIGN,BENIGN,L1,False
+407818,DoS Hulk,DoS Hulk,L2,False
+407904,Botnet,Botnet,L2,False
+407962,Infiltration - Portscan,Infiltration - Portscan,L2,False
+408128,DoS GoldenEye,DoS GoldenEye,L2,False
+408149,DoS GoldenEye,DoS GoldenEye,L2,False
+408256,Portscan,Portscan,L2,False
+408332,DoS Slowhttptest,DoS Slowhttptest,L2,False
+408350,FTP-Patator,FTP-Patator,L2,False
+408536,Infiltration - Portscan,Infiltration - Portscan,L2,False
+408801,Infiltration - Portscan,Infiltration - Portscan,L2,False
+408858,Botnet,Botnet,L2,False
+409198,DoS Slowloris,DoS Slowloris,L2,False
+409357,Infiltration - Portscan,Infiltration - Portscan,L3,False
+410522,FTP-Patator,FTP-Patator,L2,False
+411224,Portscan,Portscan,L3,False
+411283,Infiltration - Portscan,Infiltration - Portscan,L2,False
+411427,DoS Slowhttptest,DoS Slowhttptest,L2,False
+412279,DoS Hulk,DoS Hulk,L2,False
+412738,FTP-Patator,FTP-Patator,L2,False
+412996,Infiltration - Portscan,Infiltration - Portscan,L3,False
+413155,Infiltration - Portscan,Infiltration - Portscan,L2,False
+413179,FTP-Patator,FTP-Patator,L2,False
+413261,DoS GoldenEye,DoS GoldenEye,L2,False
+413293,SSH-Patator,SSH-Patator,L2,False
+413508,BENIGN,BENIGN,L1,False
+413602,SSH-Patator,SSH-Patator,L2,False
+414072,Botnet,Botnet,L2,False
+414205,SSH-Patator,SSH-Patator,L2,False
+414706,DDoS,DDoS,L3,False
+415029,DoS Hulk,DoS Hulk,L2,False
+415094,Portscan,Portscan,L2,False
+415127,DoS GoldenEye,DoS GoldenEye,L2,False
+415201,Botnet,Botnet,L2,False
+415360,FTP-Patator,FTP-Patator,L2,False
+415647,DoS Slowhttptest,DoS Slowhttptest,L2,False
+415932,Infiltration - Portscan,Infiltration - Portscan,L2,False
+416118,BENIGN,BENIGN,L1,False
+416222,Botnet,Botnet,L2,False
+416278,DoS Slowloris,DoS Slowloris,L2,False
+416540,BENIGN,BENIGN,L1,False
+416573,DDoS,DDoS,L2,False
+416744,Botnet,Botnet,L2,False
+416909,SSH-Patator,SSH-Patator,L2,False
+416961,SSH-Patator,SSH-Patator,L2,False
+417130,DoS Slowloris,DoS Slowloris,L2,False
+417131,SSH-Patator,SSH-Patator,L2,False
+417210,DoS Slowhttptest,DoS Slowhttptest,L2,False
+417469,DoS Hulk,DoS Hulk,L2,False
+417542,Portscan,Portscan,L2,False
+417693,Portscan,Portscan,L2,False
+417707,Botnet,Botnet,L2,False
+417761,DoS Slowhttptest,DoS Slowhttptest,L2,False
+418113,DDoS,DDoS,L2,False
+418134,DoS Slowloris,DoS Slowloris,L2,False
+418163,BENIGN,BENIGN,L1,False
+418225,DoS GoldenEye,DoS GoldenEye,L2,False
+418244,DoS Slowhttptest,DoS Slowhttptest,L2,False
+419055,Botnet,Botnet,L2,False
+419080,DoS Slowloris,DoS Slowloris,L2,False
+419183,BENIGN,BENIGN,L1,False
+419261,Infiltration - Portscan,Infiltration - Portscan,L2,False
+419355,Botnet,Botnet,L2,False
+419648,SSH-Patator,SSH-Patator,L2,False
+419924,DoS GoldenEye,DoS GoldenEye,L2,False

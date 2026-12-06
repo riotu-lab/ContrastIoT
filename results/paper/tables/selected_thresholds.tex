@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\caption{Thresholds selected on the 1,000-flow validation subsets and the resulting test macro-F1.}
+\label{tab:thresholds}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+Dataset & $\gamma$\_bin & $\gamma$\_llm & $\gamma$\_knn & Validation macro-F1 (\%) & Test macro-F1 (\%) selected & Test macro-F1 (\%) default \\
+\midrule
+CICIDS2017 & 0.85 & 0.75 & 0.60 & 98.93 & 97.20 & 97.20 \\
+RT-IoT22 & 0.85 & 0.75 & 0.60 & 89.43 & 96.59 & 96.59 \\
+WUSTL-EHMS-2020 & 0.70 & 0.75 & 0.60 & 76.57 & 78.56 & 74.68 \\
+\bottomrule
+\end{tabular}}
+\end{table}

@@ -1,0 +1,69 @@
+{
+ "dataset": "rtiot2022",
+ "n_flows": 2000,
+ "n_flows_reaching_llm": 1797,
+ "failed_llm_calls_excluded": 0,
+ "sampling": "random flows of the full test split",
+ "llm_model_identity": {
+  "name": "mistral:latest",
+  "digest": "6577803aa9a036369e481d648a2baebb381ebc6e897f2bb9a766a2aa7bfbc1cf",
+  "modified_at": "2026-10-15T09:15:59.321753783Z",
+  "details": {
+   "parent_model": "",
+   "format": "gguf",
+   "family": "llama",
+   "families": [
+    "llama"
+   ],
+   "parameter_size": "7.2B",
+   "quantization_level": "Q4_K_M"
+  }
+ },
+ "warmup": 20,
+ "thresholds": {
+  "binary": 0.85,
+  "llm": 0.75,
+  "knn": 0.6
+ },
+ "thresholds_source": "validation-selected",
+ "throughput_fps_sequential": 0.5065943346245946,
+ "llm_invocation_rate": 0.8985,
+ "exit_layer_pct": {
+  "L2": 88.75,
+  "L1": 10.15,
+  "L3": 1.1
+ },
+ "accuracy_on_these_flows": 0.994,
+ "peak_process_rss_mb": 970.80859375,
+ "peak_encoder_gpu_mb": 9.4619140625,
+ "gpu": "Quadro RTX 8000, 46080 MiB, 560.28.03 (x8)",
+ "cpu": "x86_64",
+ "cpu_count": 64,
+ "ram_total_gb": 424.77802658081055,
+ "faiss_threads": 1,
+ "llm_model": "mistral",
+ "llm_options": {
+  "temperature": 0.1,
+  "num_ctx": 8192,
+  "seed": 42
+ },
+ "prompt": "rtiot2022_v1_named",
+ "torch": "2.5.1+cu124",
+ "faiss": "1.13.2",
+ "memories": {
+  "binary": {
+   "index": "flat",
+   "n_flows": 88643,
+   "n_distinct": 85927,
+   "duplicate_flows_pct": 3.063975722843315,
+   "conflicting_vectors": 3
+  },
+  "attack": {
+   "index": "flat",
+   "n_flows": 79639,
+   "n_distinct": 77195,
+   "duplicate_flows_pct": 3.0688481774005183,
+   "conflicting_vectors": 3
+  }
+ }
+}
