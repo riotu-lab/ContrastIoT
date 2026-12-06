@@ -1,7 +1,6 @@
 # ContrastIoT
 
-Code and results for the paper **"Beyond Black-Box Alerts: Hierarchical Retrieval-Augmented
-Reasoning for Interpretable IoT Intrusion Detection"**, *Journal of Information Security and
+Code and results for the paper **"Beyond Black-Box Alerts: Hierarchical Retrieval-Grounded Explanations for IoT Intrusion Detection "**, *Journal of Information Security and
 Applications* (see [Citation](#citation)).
 
 ContrastIoT learns flow embeddings with a self-supervised contrastive encoder, stores labelled
