@@ -24,7 +24,7 @@ src/contrastiot/     the method
 experiments/         one script per step (below)
 tests/               unit tests on toy data
 data/                dataset files (not distributed; see data/README.md)
-results/             all results of the paper (below)
+results/             all results of the paper  
 run_all.sh           runs the whole pipeline
 ```
 ## Protocol in brief
